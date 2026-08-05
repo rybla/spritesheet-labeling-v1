@@ -1,0 +1,5193 @@
+{
+  "size": 16,
+  "margin": 1,
+  "labels": [
+    {
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "category": "table",
+      "label": "table_large_wood_top_1",
+      "type": "table",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "table_large_wood_0",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 0
+      },
+      "category": "table",
+      "label": "table_large_wood_top_2",
+      "type": "table",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "table_large_wood_0",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 0
+      },
+      "category": "table",
+      "label": "table_oval_wood_top_1",
+      "type": "table",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "table_oval_wood_0",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 0
+      },
+      "category": "table",
+      "label": "table_oval_wood_top_2",
+      "type": "table",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "table_oval_wood_0",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 0
+      },
+      "category": "table",
+      "label": "table_square_wood_1",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 0
+      },
+      "category": "table",
+      "label": "table_square_wood_2",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 0
+      },
+      "category": "table",
+      "label": "table_round_wood_1",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 0
+      },
+      "category": "table",
+      "label": "table_round_wood_2",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 0
+      },
+      "category": "bed",
+      "label": "bed_orange_double_top_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_orange_double_8",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 0
+      },
+      "category": "bed",
+      "label": "bed_orange_double_top_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_orange_double_9",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 0
+      },
+      "category": "bed",
+      "label": "bed_orange_single_top_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_orange_single_10",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 0
+      },
+      "category": "bed",
+      "label": "bed_orange_single_top_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_orange_single_11",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 0
+      },
+      "category": "bed",
+      "label": "bed_canopy_orange_top_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_canopy_orange_12",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 0
+      },
+      "category": "bed",
+      "label": "bed_canopy_orange_top_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_canopy_orange_13",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 0
+      },
+      "category": "bed",
+      "label": "bed_canopy_green_top_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_canopy_green_14",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 0
+      },
+      "category": "bed",
+      "label": "bed_canopy_green_top_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_canopy_green_15",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 0
+      },
+      "category": "decoration",
+      "label": "plant_potted_1",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 0
+      },
+      "category": "decoration",
+      "label": "plant_potted_2",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 0
+      },
+      "category": "decoration",
+      "label": "scroll_map_1",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 0
+      },
+      "category": "decoration",
+      "label": "scroll_map_2",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 0
+      },
+      "category": "lighting",
+      "label": "candelabra_wall_silver_1",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 0
+      },
+      "category": "lighting",
+      "label": "candelabra_wall_silver_2",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 0
+      },
+      "category": "lighting",
+      "label": "hanging_lantern_top_1",
+      "type": "lighting",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "hanging_lantern_22",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 0
+      },
+      "category": "window",
+      "label": "curtain_orange_top_1",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_orange_r0_23",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 0
+      },
+      "category": "window",
+      "label": "curtain_orange_top_2",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_orange_r0_24",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 0
+      },
+      "category": "window",
+      "label": "curtain_blue_top_1",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_blue_r0_25",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 0
+      },
+      "category": "window",
+      "label": "curtain_blue_top_2",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_blue_r0_26",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 1
+      },
+      "category": "table",
+      "label": "table_large_wood_bottom_1",
+      "type": "table",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "table_large_wood_1",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 1
+      },
+      "category": "table",
+      "label": "table_large_wood_bottom_2",
+      "type": "table",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "table_large_wood_1",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 1
+      },
+      "category": "table",
+      "label": "table_oval_wood_bottom_1",
+      "type": "table",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "table_oval_wood_1",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 1
+      },
+      "category": "table",
+      "label": "table_oval_wood_bottom_2",
+      "type": "table",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "table_oval_wood_1",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 1
+      },
+      "category": "table",
+      "label": "table_square_wood_3",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 1
+      },
+      "category": "table",
+      "label": "table_square_wood_4",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 1
+      },
+      "category": "table",
+      "label": "table_round_wood_3",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 1
+      },
+      "category": "bed",
+      "label": "bed_orange_double_bottom_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_orange_double_8",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 1
+      },
+      "category": "bed",
+      "label": "bed_orange_double_bottom_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_orange_double_9",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 1
+      },
+      "category": "bed",
+      "label": "bed_orange_single_bottom_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_orange_single_10",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 1
+      },
+      "category": "bed",
+      "label": "bed_orange_single_bottom_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_orange_single_11",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 1
+      },
+      "category": "bed",
+      "label": "bed_canopy_orange_bottom_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_canopy_orange_12",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 1
+      },
+      "category": "bed",
+      "label": "bed_canopy_orange_bottom_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_canopy_orange_13",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 1
+      },
+      "category": "bed",
+      "label": "bed_canopy_green_bottom_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_canopy_green_14",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 1
+      },
+      "category": "bed",
+      "label": "bed_canopy_green_bottom_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_canopy_green_15",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 1
+      },
+      "category": "decoration",
+      "label": "hanging_banner_1",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 1
+      },
+      "category": "decoration",
+      "label": "hanging_banner_2",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 1
+      },
+      "category": "decoration",
+      "label": "hanging_banner_3",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 1
+      },
+      "category": "lighting",
+      "label": "candelabra_wall_gold_1",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 1
+      },
+      "category": "lighting",
+      "label": "candelabra_wall_gold_2",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 1
+      },
+      "category": "lighting",
+      "label": "candelabra_wall_gold_3",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 1
+      },
+      "category": "lighting",
+      "label": "hanging_lantern_bottom_1",
+      "type": "lighting",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "hanging_lantern_22",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 1
+      },
+      "category": "window",
+      "label": "curtain_orange_bottom_1",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_orange_r0_23",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 1
+      },
+      "category": "window",
+      "label": "curtain_orange_bottom_2",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_orange_r0_24",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 1
+      },
+      "category": "window",
+      "label": "curtain_blue_bottom_1",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_blue_r0_25",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 1
+      },
+      "category": "window",
+      "label": "curtain_blue_bottom_2",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_blue_r0_26",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 2
+      },
+      "category": "chair",
+      "label": "chair_wooden_1",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 2
+      },
+      "category": "chair",
+      "label": "chair_wooden_2",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 2
+      },
+      "category": "chair",
+      "label": "chair_wooden_3",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 2
+      },
+      "category": "chair",
+      "label": "chair_wooden_4",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 2
+      },
+      "category": "table",
+      "label": "table_square_wood_5",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 2
+      },
+      "category": "table",
+      "label": "table_square_wood_6",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 2
+      },
+      "category": "table",
+      "label": "table_round_wood_4",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 2
+      },
+      "category": "bed",
+      "label": "bed_green_double_top_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_green_double_8",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 2
+      },
+      "category": "bed",
+      "label": "bed_green_double_top_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_green_double_9",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 2
+      },
+      "category": "bed",
+      "label": "bed_green_single_top_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_green_single_10",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 2
+      },
+      "category": "bed",
+      "label": "bed_green_single_top_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_green_single_11",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 2
+      },
+      "category": "bed",
+      "label": "bed_royal_orange_top_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_royal_orange_12",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 2
+      },
+      "category": "bed",
+      "label": "bed_royal_orange_top_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_royal_orange_13",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 2
+      },
+      "category": "bed",
+      "label": "bed_royal_green_top_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_royal_green_14",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 2
+      },
+      "category": "bed",
+      "label": "bed_royal_green_top_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_royal_green_15",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 2
+      },
+      "category": "decoration",
+      "label": "hanging_banner_4",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 2
+      },
+      "category": "decoration",
+      "label": "hanging_banner_5",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 2
+      },
+      "category": "decoration",
+      "label": "hanging_banner_6",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 2
+      },
+      "category": "lighting",
+      "label": "candelabra_tall_1",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 2
+      },
+      "category": "lighting",
+      "label": "candelabra_tall_2",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 2
+      },
+      "category": "lighting",
+      "label": "candelabra_tall_3",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 2
+      },
+      "category": "lighting",
+      "label": "candelabra_tall_4",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 2
+      },
+      "category": "window",
+      "label": "curtain_orange_top_3",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_orange_r1_23",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 2
+      },
+      "category": "window",
+      "label": "curtain_orange_top_4",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_orange_r1_24",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 2
+      },
+      "category": "window",
+      "label": "curtain_blue_top_3",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_blue_r1_25",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 2
+      },
+      "category": "window",
+      "label": "curtain_blue_top_4",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_blue_r1_26",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 3
+      },
+      "category": "chair",
+      "label": "stool_wooden_1",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 3
+      },
+      "category": "chair",
+      "label": "stool_wooden_2",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 3
+      },
+      "category": "chair",
+      "label": "stool_wooden_3",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 3
+      },
+      "category": "chair",
+      "label": "stool_wooden_4",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 3
+      },
+      "category": "table",
+      "label": "table_end_wood_1",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 3
+      },
+      "category": "table",
+      "label": "table_end_wood_2",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 3
+      },
+      "category": "table",
+      "label": "table_end_wood_3",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 3
+      },
+      "category": "bed",
+      "label": "bed_green_double_bottom_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_green_double_8",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 3
+      },
+      "category": "bed",
+      "label": "bed_green_double_bottom_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_green_double_9",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 3
+      },
+      "category": "bed",
+      "label": "bed_green_single_bottom_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_green_single_10",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 3
+      },
+      "category": "bed",
+      "label": "bed_green_single_bottom_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_green_single_11",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 3
+      },
+      "category": "bed",
+      "label": "bed_royal_orange_bottom_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_royal_orange_12",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 3
+      },
+      "category": "bed",
+      "label": "bed_royal_orange_bottom_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_royal_orange_13",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 3
+      },
+      "category": "bed",
+      "label": "bed_royal_green_bottom_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_royal_green_14",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 3
+      },
+      "category": "bed",
+      "label": "bed_royal_green_bottom_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_royal_green_15",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 3
+      },
+      "category": "item",
+      "label": "pottery_container_1",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 3
+      },
+      "category": "item",
+      "label": "pottery_container_2",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 3
+      },
+      "category": "item",
+      "label": "pottery_container_3",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 3
+      },
+      "category": "lighting",
+      "label": "candelabra_tall_5",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 3
+      },
+      "category": "lighting",
+      "label": "candelabra_tall_6",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 3
+      },
+      "category": "lighting",
+      "label": "candelabra_tall_7",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 3
+      },
+      "category": "lighting",
+      "label": "candelabra_tall_8",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 3
+      },
+      "category": "window",
+      "label": "curtain_orange_bottom_3",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_orange_r1_23",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 3
+      },
+      "category": "window",
+      "label": "curtain_orange_bottom_4",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_orange_r1_24",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 3
+      },
+      "category": "window",
+      "label": "curtain_blue_bottom_3",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_blue_r1_25",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 3
+      },
+      "category": "window",
+      "label": "curtain_blue_bottom_4",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_blue_r1_26",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 4
+      },
+      "category": "chair",
+      "label": "chair_simple_1",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 4
+      },
+      "category": "chair",
+      "label": "chair_simple_2",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 4
+      },
+      "category": "chair",
+      "label": "chair_simple_3",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 4
+      },
+      "category": "chair",
+      "label": "chair_simple_4",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 4
+      },
+      "category": "table",
+      "label": "desk_small_wood_1",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 4
+      },
+      "category": "table",
+      "label": "desk_small_wood_2",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 4
+      },
+      "category": "table",
+      "label": "desk_small_wood_3",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 4
+      },
+      "category": "table",
+      "label": "nightstand_wood_1",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 4
+      },
+      "category": "bed",
+      "label": "bed_tan_double_top_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_tan_double_8",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 4
+      },
+      "category": "bed",
+      "label": "bed_tan_double_top_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_tan_double_9",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 4
+      },
+      "category": "bed",
+      "label": "bed_tan_single_top_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_tan_single_10",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 4
+      },
+      "category": "bed",
+      "label": "bed_tan_single_top_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_tan_single_11",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 4
+      },
+      "category": "bed",
+      "label": "bed_royal_tan_top_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_royal_tan_12",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 4
+      },
+      "category": "bed",
+      "label": "bed_royal_tan_top_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_royal_tan_13",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 4
+      },
+      "category": "bed",
+      "label": "bed_royal_tan_top_3",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_royal_tan_alt_14",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 4
+      },
+      "category": "bed",
+      "label": "bed_royal_tan_top_4",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_royal_tan_alt_15",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 4
+      },
+      "category": "lighting",
+      "label": "lamp_crystal_1",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 4
+      },
+      "category": "lighting",
+      "label": "lamp_crystal_2",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 4
+      },
+      "category": "lighting",
+      "label": "lamp_crystal_3",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 4
+      },
+      "category": "lighting",
+      "label": "candelabra_tall_9",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 4
+      },
+      "category": "lighting",
+      "label": "candelabra_tall_10",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 4
+      },
+      "category": "lighting",
+      "label": "candelabra_tall_11",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 4
+      },
+      "category": "lighting",
+      "label": "candelabra_tall_12",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 4
+      },
+      "category": "window",
+      "label": "curtain_green_top_1",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_green_r0_23",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 4
+      },
+      "category": "window",
+      "label": "curtain_green_top_2",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_green_r0_24",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 4
+      },
+      "category": "window",
+      "label": "curtain_grey_top_1",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_grey_r0_25",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 4
+      },
+      "category": "window",
+      "label": "curtain_grey_top_2",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_grey_r0_26",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 5
+      },
+      "category": "chair",
+      "label": "armchair_padded_1",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 5
+      },
+      "category": "chair",
+      "label": "armchair_padded_2",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 5
+      },
+      "category": "chair",
+      "label": "armchair_padded_3",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 5
+      },
+      "category": "chair",
+      "label": "armchair_padded_4",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 5
+      },
+      "category": "storage",
+      "label": "drawer_unit_small_1",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 5
+      },
+      "category": "storage",
+      "label": "drawer_unit_small_2",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 5
+      },
+      "category": "storage",
+      "label": "drawer_unit_small_3",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 5
+      },
+      "category": "bed",
+      "label": "bed_tan_double_bottom_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_tan_double_8",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 5
+      },
+      "category": "bed",
+      "label": "bed_tan_double_bottom_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_tan_double_9",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 5
+      },
+      "category": "bed",
+      "label": "bed_tan_single_bottom_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_tan_single_10",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 5
+      },
+      "category": "bed",
+      "label": "bed_tan_single_bottom_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_tan_single_11",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 5
+      },
+      "category": "bed",
+      "label": "bed_royal_tan_bottom_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_royal_tan_12",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 5
+      },
+      "category": "bed",
+      "label": "bed_royal_tan_bottom_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_royal_tan_13",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 5
+      },
+      "category": "bed",
+      "label": "bed_royal_tan_bottom_3",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_royal_tan_alt_14",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 5
+      },
+      "category": "bed",
+      "label": "bed_royal_tan_bottom_4",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_royal_tan_alt_15",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 5
+      },
+      "category": "lighting",
+      "label": "lamp_crystal_4",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 5
+      },
+      "category": "lighting",
+      "label": "lamp_crystal_5",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 5
+      },
+      "category": "lighting",
+      "label": "lamp_crystal_6",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 5
+      },
+      "category": "lighting",
+      "label": "candelabra_tall_13",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 5
+      },
+      "category": "lighting",
+      "label": "candelabra_tall_14",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 5
+      },
+      "category": "lighting",
+      "label": "candelabra_tall_15",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 5
+      },
+      "category": "lighting",
+      "label": "candelabra_tall_16",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 5
+      },
+      "category": "window",
+      "label": "curtain_green_bottom_1",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_green_r0_23",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 5
+      },
+      "category": "window",
+      "label": "curtain_green_bottom_2",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_green_r0_24",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 5
+      },
+      "category": "window",
+      "label": "curtain_grey_bottom_1",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_grey_r0_25",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 5
+      },
+      "category": "window",
+      "label": "curtain_grey_bottom_2",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_grey_r0_26",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 6
+      },
+      "category": "chair",
+      "label": "throne_ornate_1",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 6
+      },
+      "category": "chair",
+      "label": "throne_ornate_2",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 6
+      },
+      "category": "chair",
+      "label": "throne_ornate_3",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 6
+      },
+      "category": "chair",
+      "label": "throne_ornate_4",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 6
+      },
+      "category": "chair",
+      "label": "bench_wooden_1",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 6
+      },
+      "category": "chair",
+      "label": "bench_wooden_2",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 6
+      },
+      "category": "chair",
+      "label": "bench_wooden_3",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 6
+      },
+      "category": "chair",
+      "label": "bench_wooden_4",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 6
+      },
+      "category": "chair",
+      "label": "bench_wooden_5",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 6
+      },
+      "category": "bed",
+      "label": "bunk_bed_orange_top_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bunk_bed_orange_9",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 6
+      },
+      "category": "bed",
+      "label": "bunk_bed_green_top_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bunk_bed_green_10",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 6
+      },
+      "category": "bed",
+      "label": "bunk_bed_green_top_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bunk_bed_green_11",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 6
+      },
+      "category": "bed",
+      "label": "bunk_bed_tan_top_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bunk_bed_tan_12",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 6
+      },
+      "category": "bed",
+      "label": "bunk_bed_tan_top_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bunk_bed_tan_13",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 6
+      },
+      "category": "bed",
+      "label": "bed_wood_orange_top_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_wood_orange_14",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 6
+      },
+      "category": "bed",
+      "label": "bed_wood_orange_top_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_wood_orange_15",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 6
+      },
+      "category": "lighting",
+      "label": "candlestick_small_1",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 6
+      },
+      "category": "lighting",
+      "label": "candlestick_small_2",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 6
+      },
+      "category": "lighting",
+      "label": "candlestick_small_3",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 6
+      },
+      "category": "lighting",
+      "label": "torch_wall_1",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 6
+      },
+      "category": "lighting",
+      "label": "torch_wall_2",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 6
+      },
+      "category": "lighting",
+      "label": "torch_wall_3",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 6
+      },
+      "category": "lighting",
+      "label": "torch_wall_4",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 6
+      },
+      "category": "window",
+      "label": "curtain_green_top_3",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_green_r1_23",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 6
+      },
+      "category": "window",
+      "label": "curtain_green_top_4",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_green_r1_24",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 6
+      },
+      "category": "window",
+      "label": "curtain_grey_top_3",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_grey_r1_25",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 6
+      },
+      "category": "window",
+      "label": "curtain_grey_top_4",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_grey_r1_26",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 7
+      },
+      "category": "chair",
+      "label": "chair_cushioned_1",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 7
+      },
+      "category": "chair",
+      "label": "chair_cushioned_2",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 7
+      },
+      "category": "chair",
+      "label": "chair_cushioned_3",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 7
+      },
+      "category": "chair",
+      "label": "chair_cushioned_4",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 7
+      },
+      "category": "chair",
+      "label": "sofa_orange_1",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 7
+      },
+      "category": "chair",
+      "label": "sofa_orange_2",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 7
+      },
+      "category": "chair",
+      "label": "sofa_orange_3",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 7
+      },
+      "category": "chair",
+      "label": "sofa_orange_4",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 7
+      },
+      "category": "chair",
+      "label": "sofa_orange_5",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 7
+      },
+      "category": "bed",
+      "label": "bunk_bed_orange_bottom_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bunk_bed_orange_9",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 7
+      },
+      "category": "bed",
+      "label": "bunk_bed_green_bottom_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bunk_bed_green_10",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 7
+      },
+      "category": "bed",
+      "label": "bunk_bed_green_bottom_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bunk_bed_green_11",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 7
+      },
+      "category": "bed",
+      "label": "bunk_bed_tan_bottom_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bunk_bed_tan_12",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 7
+      },
+      "category": "bed",
+      "label": "bunk_bed_tan_bottom_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bunk_bed_tan_13",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 7
+      },
+      "category": "bed",
+      "label": "bed_wood_orange_bottom_1",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_wood_orange_14",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 7
+      },
+      "category": "bed",
+      "label": "bed_wood_orange_bottom_2",
+      "type": "bed",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "bed_wood_orange_15",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 7
+      },
+      "category": "lighting",
+      "label": "candlestick_small_4",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 7
+      },
+      "category": "lighting",
+      "label": "candlestick_small_5",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 7
+      },
+      "category": "lighting",
+      "label": "candlestick_small_6",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 7
+      },
+      "category": "lighting",
+      "label": "torch_wall_5",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 7
+      },
+      "category": "lighting",
+      "label": "torch_wall_6",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 7
+      },
+      "category": "lighting",
+      "label": "torch_wall_7",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 7
+      },
+      "category": "lighting",
+      "label": "torch_wall_8",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 7
+      },
+      "category": "window",
+      "label": "curtain_green_bottom_3",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_green_r1_23",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 7
+      },
+      "category": "window",
+      "label": "curtain_green_bottom_4",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_green_r1_24",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 7
+      },
+      "category": "window",
+      "label": "curtain_grey_bottom_3",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_grey_r1_25",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 7
+      },
+      "category": "window",
+      "label": "curtain_grey_bottom_4",
+      "type": "window",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "curtain_grey_r1_26",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 8
+      },
+      "category": "chair",
+      "label": "chair_office_1",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 8
+      },
+      "category": "chair",
+      "label": "chair_office_2",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 8
+      },
+      "category": "chair",
+      "label": "chair_office_3",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 8
+      },
+      "category": "chair",
+      "label": "chair_office_4",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 8
+      },
+      "category": "chair",
+      "label": "sofa_tan_1",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 8
+      },
+      "category": "chair",
+      "label": "sofa_tan_2",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 8
+      },
+      "category": "chair",
+      "label": "sofa_tan_3",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 8
+      },
+      "category": "chair",
+      "label": "sofa_tan_4",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 8
+      },
+      "category": "chair",
+      "label": "sofa_tan_5",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 8
+      },
+      "category": "bed",
+      "label": "bed_frame_base_1",
+      "type": "bed"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 8
+      },
+      "category": "bed",
+      "label": "bed_frame_base_2",
+      "type": "bed"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 8
+      },
+      "category": "bed",
+      "label": "bed_frame_base_3",
+      "type": "bed"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 8
+      },
+      "category": "bed",
+      "label": "bed_frame_base_4",
+      "type": "bed"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 8
+      },
+      "category": "bed",
+      "label": "bed_frame_base_5",
+      "type": "bed"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 8
+      },
+      "category": "chair",
+      "label": "sofa_large_orange_1",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 8
+      },
+      "category": "chair",
+      "label": "sofa_large_orange_2",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 8
+      },
+      "category": "chair",
+      "label": "sofa_large_orange_3",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 8
+      },
+      "category": "chair",
+      "label": "sofa_large_green_1",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 8
+      },
+      "category": "chair",
+      "label": "sofa_large_green_2",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 8
+      },
+      "category": "stairs",
+      "label": "ladder_wood_1",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 8
+      },
+      "category": "decoration",
+      "label": "wall_shield_1",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 8
+      },
+      "category": "decoration",
+      "label": "piano_grand_keys_1",
+      "type": "decoration",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "piano_grand_r8",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 8
+      },
+      "category": "decoration",
+      "label": "piano_grand_keys_2",
+      "type": "decoration",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "piano_grand_r8",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 8
+      },
+      "category": "hearth",
+      "label": "fireplace_stone_top_1",
+      "type": "hearth",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "fireplace_stone_r8",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 8
+      },
+      "category": "hearth",
+      "label": "fireplace_stone_top_2",
+      "type": "hearth",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "fireplace_stone_r8",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 9
+      },
+      "category": "ground",
+      "label": "rug_patterned_orange_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 9
+      },
+      "category": "ground",
+      "label": "rug_patterned_orange_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 9
+      },
+      "category": "ground",
+      "label": "rug_patterned_orange_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 9
+      },
+      "category": "ground",
+      "label": "rug_patterned_orange_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 9
+      },
+      "category": "ground",
+      "label": "rug_bordered_red_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 9
+      },
+      "category": "ground",
+      "label": "rug_bordered_red_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 9
+      },
+      "category": "ground",
+      "label": "rug_bordered_red_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 9
+      },
+      "category": "ground",
+      "label": "rug_bordered_red_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 9
+      },
+      "category": "ground",
+      "label": "rug_patterned_green_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 9
+      },
+      "category": "ground",
+      "label": "rug_patterned_green_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 9
+      },
+      "category": "ground",
+      "label": "rug_patterned_green_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 9
+      },
+      "category": "ground",
+      "label": "rug_patterned_green_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 9
+      },
+      "category": "ground",
+      "label": "rug_bordered_green_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 9
+      },
+      "category": "ground",
+      "label": "rug_bordered_green_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 9
+      },
+      "category": "ground",
+      "label": "rug_bordered_green_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 9
+      },
+      "category": "ground",
+      "label": "rug_bordered_green_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 9
+      },
+      "category": "chair",
+      "label": "sofa_large_orange_4",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 9
+      },
+      "category": "chair",
+      "label": "sofa_large_orange_5",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 9
+      },
+      "category": "chair",
+      "label": "sofa_large_orange_6",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 9
+      },
+      "category": "chair",
+      "label": "sofa_large_green_3",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 9
+      },
+      "category": "chair",
+      "label": "sofa_large_green_4",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 9
+      },
+      "category": "stairs",
+      "label": "ladder_wood_2",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 9
+      },
+      "category": "decoration",
+      "label": "wall_shield_2",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 9
+      },
+      "category": "decoration",
+      "label": "piano_grand_bench_1",
+      "type": "decoration",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "piano_grand_r9",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 9
+      },
+      "category": "decoration",
+      "label": "piano_grand_bench_2",
+      "type": "decoration",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "piano_grand_r9",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 9
+      },
+      "category": "hearth",
+      "label": "fireplace_stone_bottom_1",
+      "type": "hearth",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "fireplace_stone_r9",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 9
+      },
+      "category": "hearth",
+      "label": "fireplace_stone_bottom_2",
+      "type": "hearth",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "fireplace_stone_r9",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "rug_patterned_orange_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "rug_patterned_orange_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "rug_patterned_orange_7",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "rug_patterned_orange_8",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "rug_bordered_red_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "rug_bordered_red_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "rug_bordered_red_7",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "rug_bordered_red_8",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "rug_patterned_green_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "rug_patterned_green_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "rug_patterned_green_7",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "rug_patterned_green_8",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "rug_bordered_green_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "rug_bordered_green_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "rug_bordered_green_7",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "rug_bordered_green_8",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 10
+      },
+      "category": "chair",
+      "label": "sofa_large_orange_7",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 10
+      },
+      "category": "chair",
+      "label": "sofa_large_orange_8",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 10
+      },
+      "category": "chair",
+      "label": "sofa_large_orange_9",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 10
+      },
+      "category": "chair",
+      "label": "sofa_large_green_5",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 10
+      },
+      "category": "chair",
+      "label": "sofa_large_green_6",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 10
+      },
+      "category": "stairs",
+      "label": "ladder_wood_3",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 10
+      },
+      "category": "decoration",
+      "label": "wall_shield_3",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 10
+      },
+      "category": "table",
+      "label": "sideboard_wood_1",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 10
+      },
+      "category": "table",
+      "label": "sideboard_wood_2",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 10
+      },
+      "category": "hearth",
+      "label": "fireplace_brick_top_1",
+      "type": "hearth",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "fireplace_brick_r10",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 10
+      },
+      "category": "hearth",
+      "label": "fireplace_brick_top_2",
+      "type": "hearth",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "fireplace_brick_r10",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "rug_patterned_orange_9",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "rug_patterned_orange_10",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "rug_patterned_orange_11",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "rug_patterned_orange_12",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "rug_bordered_red_9",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "rug_bordered_red_10",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "rug_bordered_red_11",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "rug_bordered_red_12",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "rug_patterned_green_9",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "rug_patterned_green_10",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "rug_patterned_green_11",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "rug_patterned_green_12",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "rug_bordered_green_9",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "rug_bordered_green_10",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "rug_bordered_green_11",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "rug_bordered_green_12",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 11
+      },
+      "category": "chair",
+      "label": "sofa_large_orange_10",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 11
+      },
+      "category": "chair",
+      "label": "sofa_large_orange_11",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 11
+      },
+      "category": "chair",
+      "label": "sofa_large_orange_12",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 11
+      },
+      "category": "chair",
+      "label": "sofa_large_green_7",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 11
+      },
+      "category": "chair",
+      "label": "sofa_large_green_8",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 11
+      },
+      "category": "stairs",
+      "label": "ladder_wood_4",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 11
+      },
+      "category": "decoration",
+      "label": "wall_shield_4",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 11
+      },
+      "category": "table",
+      "label": "sideboard_wood_3",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 11
+      },
+      "category": "table",
+      "label": "sideboard_wood_4",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 11
+      },
+      "category": "hearth",
+      "label": "fireplace_brick_bottom_1",
+      "type": "hearth",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "fireplace_brick_r11",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 11
+      },
+      "category": "hearth",
+      "label": "fireplace_brick_bottom_2",
+      "type": "hearth",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "fireplace_brick_r11",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 12
+      },
+      "category": "storage",
+      "label": "kitchen_counter_left_1",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 12
+      },
+      "category": "storage",
+      "label": "kitchen_counter_plain_1",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 12
+      },
+      "category": "storage",
+      "label": "kitchen_counter_plain_2",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 12
+      },
+      "category": "storage",
+      "label": "kitchen_counter_cutting_board_1",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 12
+      },
+      "category": "storage",
+      "label": "kitchen_counter_plates_1",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 12
+      },
+      "category": "storage",
+      "label": "kitchen_counter_oil_bottles_1",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 12
+      },
+      "category": "storage",
+      "label": "kitchen_counter_potion_jars_1",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 12
+      },
+      "category": "storage",
+      "label": "kitchen_counter_food_1",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 12
+      },
+      "category": "plumbing",
+      "label": "kitchen_counter_sink_1",
+      "type": "plumbing"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 12
+      },
+      "category": "plumbing",
+      "label": "kitchen_sink_basin_1",
+      "type": "plumbing"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 12
+      },
+      "category": "storage",
+      "label": "kitchen_counter_island_1",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 12
+      },
+      "category": "storage",
+      "label": "kitchen_counter_island_2",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 12
+      },
+      "category": "table",
+      "label": "bar_counter_wood_1",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 12
+      },
+      "category": "table",
+      "label": "bar_counter_wood_2",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 12
+      },
+      "category": "chair",
+      "label": "stool_padded_green_1",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 12
+      },
+      "category": "chair",
+      "label": "stool_padded_green_2",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 12
+      },
+      "category": "decoration",
+      "label": "picture_small_framed_1",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 12
+      },
+      "category": "decoration",
+      "label": "picture_small_framed_2",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 12
+      },
+      "category": "decoration",
+      "label": "picture_small_framed_3",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 12
+      },
+      "category": "decoration",
+      "label": "painting_medium_framed_1",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 12
+      },
+      "category": "decoration",
+      "label": "painting_medium_framed_2",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 12
+      },
+      "category": "decoration",
+      "label": "painting_medium_framed_3",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 12
+      },
+      "category": "decoration",
+      "label": "mirror_tall_top_1",
+      "type": "decoration",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "mirror_tall_r0_22",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 12
+      },
+      "category": "storage",
+      "label": "wardrobe_curtain_orange_top_1",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wardrobe_curtain_orange_23",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 12
+      },
+      "category": "storage",
+      "label": "wardrobe_curtain_orange_top_2",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wardrobe_curtain_orange_24",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 12
+      },
+      "category": "storage",
+      "label": "wardrobe_open_wood_top_1",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wardrobe_open_wood_25",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 12
+      },
+      "category": "storage",
+      "label": "wardrobe_open_wood_top_2",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wardrobe_open_wood_26",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "kitchen_counter_left_2",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "kitchen_counter_plain_3",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "kitchen_counter_plain_4",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "kitchen_counter_cutting_board_2",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "kitchen_counter_plates_2",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "kitchen_counter_oil_bottles_2",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "kitchen_counter_potion_jars_2",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "kitchen_counter_food_2",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 13
+      },
+      "category": "plumbing",
+      "label": "kitchen_counter_sink_2",
+      "type": "plumbing"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 13
+      },
+      "category": "plumbing",
+      "label": "kitchen_sink_basin_2",
+      "type": "plumbing"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "kitchen_counter_island_3",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "kitchen_counter_island_4",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 13
+      },
+      "category": "table",
+      "label": "bar_counter_wood_3",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 13
+      },
+      "category": "table",
+      "label": "bar_counter_wood_4",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "chest_small_wood_1",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "chest_small_wood_2",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 13
+      },
+      "category": "decoration",
+      "label": "picture_small_framed_4",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 13
+      },
+      "category": "decoration",
+      "label": "picture_small_framed_5",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 13
+      },
+      "category": "decoration",
+      "label": "picture_small_framed_6",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 13
+      },
+      "category": "decoration",
+      "label": "painting_medium_framed_4",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 13
+      },
+      "category": "decoration",
+      "label": "painting_medium_framed_5",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 13
+      },
+      "category": "decoration",
+      "label": "painting_medium_framed_6",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 13
+      },
+      "category": "decoration",
+      "label": "mirror_tall_bottom_1",
+      "type": "decoration",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "mirror_tall_r0_22",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "wardrobe_curtain_orange_bottom_1",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wardrobe_curtain_orange_23",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "wardrobe_curtain_orange_bottom_2",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wardrobe_curtain_orange_24",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "wardrobe_open_wood_bottom_1",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wardrobe_open_wood_25",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "wardrobe_open_wood_bottom_2",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wardrobe_open_wood_26",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 14
+      },
+      "category": "storage",
+      "label": "kitchen_counter_left_3",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 14
+      },
+      "category": "storage",
+      "label": "kitchen_counter_plain_5",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 14
+      },
+      "category": "storage",
+      "label": "kitchen_counter_plain_6",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 14
+      },
+      "category": "storage",
+      "label": "kitchen_counter_cutting_board_3",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 14
+      },
+      "category": "storage",
+      "label": "kitchen_counter_plates_3",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 14
+      },
+      "category": "storage",
+      "label": "kitchen_counter_oil_bottles_3",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 14
+      },
+      "category": "storage",
+      "label": "kitchen_counter_potion_jars_3",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 14
+      },
+      "category": "storage",
+      "label": "kitchen_counter_food_3",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 14
+      },
+      "category": "plumbing",
+      "label": "kitchen_counter_sink_3",
+      "type": "plumbing"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 14
+      },
+      "category": "storage",
+      "label": "kitchen_counter_island_5",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 14
+      },
+      "category": "storage",
+      "label": "kitchen_counter_island_6",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 14
+      },
+      "category": "table",
+      "label": "bar_counter_wood_5",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 14
+      },
+      "category": "table",
+      "label": "bar_counter_wood_6",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 14
+      },
+      "category": "hearth",
+      "label": "stove_iron_1",
+      "type": "hearth"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 14
+      },
+      "category": "hearth",
+      "label": "stove_iron_2",
+      "type": "hearth"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 14
+      },
+      "category": "decoration",
+      "label": "tapestry_wide_1",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 14
+      },
+      "category": "decoration",
+      "label": "tapestry_wide_2",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 14
+      },
+      "category": "decoration",
+      "label": "tapestry_wide_3",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 14
+      },
+      "category": "decoration",
+      "label": "painting_tall_framed_1",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 14
+      },
+      "category": "decoration",
+      "label": "painting_tall_framed_2",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 14
+      },
+      "category": "decoration",
+      "label": "painting_tall_framed_3",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 14
+      },
+      "category": "decoration",
+      "label": "mirror_tall_top_2",
+      "type": "decoration",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "mirror_tall_r1_22",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 14
+      },
+      "category": "storage",
+      "label": "dresser_wood_top_1",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "dresser_wood_23",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 14
+      },
+      "category": "storage",
+      "label": "dresser_wood_top_2",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "dresser_wood_24",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 14
+      },
+      "category": "storage",
+      "label": "wardrobe_closed_wood_top_1",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wardrobe_closed_wood_25",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 14
+      },
+      "category": "storage",
+      "label": "wardrobe_closed_wood_top_2",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wardrobe_closed_wood_26",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 15
+      },
+      "category": "storage",
+      "label": "kitchen_counter_left_4",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 15
+      },
+      "category": "storage",
+      "label": "kitchen_counter_plain_7",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 15
+      },
+      "category": "storage",
+      "label": "kitchen_counter_plain_8",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 15
+      },
+      "category": "storage",
+      "label": "kitchen_counter_cutting_board_4",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 15
+      },
+      "category": "storage",
+      "label": "kitchen_counter_plates_4",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 15
+      },
+      "category": "storage",
+      "label": "kitchen_counter_oil_bottles_4",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 15
+      },
+      "category": "storage",
+      "label": "kitchen_counter_potion_jars_4",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 15
+      },
+      "category": "storage",
+      "label": "kitchen_counter_food_4",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 15
+      },
+      "category": "plumbing",
+      "label": "kitchen_counter_sink_4",
+      "type": "plumbing"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 15
+      },
+      "category": "storage",
+      "label": "kitchen_counter_island_7",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 15
+      },
+      "category": "storage",
+      "label": "kitchen_counter_island_8",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 15
+      },
+      "category": "storage",
+      "label": "kitchen_counter_island_9",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 15
+      },
+      "category": "table",
+      "label": "bar_counter_wood_7",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 15
+      },
+      "category": "table",
+      "label": "bar_counter_wood_8",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 15
+      },
+      "category": "hearth",
+      "label": "stove_iron_3",
+      "type": "hearth"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 15
+      },
+      "category": "hearth",
+      "label": "stove_iron_4",
+      "type": "hearth"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 15
+      },
+      "category": "decoration",
+      "label": "tapestry_wide_4",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 15
+      },
+      "category": "decoration",
+      "label": "tapestry_wide_5",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 15
+      },
+      "category": "decoration",
+      "label": "tapestry_wide_6",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 15
+      },
+      "category": "decoration",
+      "label": "painting_tall_framed_4",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 15
+      },
+      "category": "decoration",
+      "label": "painting_tall_framed_5",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 15
+      },
+      "category": "decoration",
+      "label": "painting_tall_framed_6",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 15
+      },
+      "category": "decoration",
+      "label": "mirror_tall_bottom_2",
+      "type": "decoration",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "mirror_tall_r1_22",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 15
+      },
+      "category": "storage",
+      "label": "dresser_wood_bottom_1",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "dresser_wood_23",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 15
+      },
+      "category": "storage",
+      "label": "dresser_wood_bottom_2",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "dresser_wood_24",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 15
+      },
+      "category": "storage",
+      "label": "wardrobe_closed_wood_bottom_1",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wardrobe_closed_wood_25",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 15
+      },
+      "category": "storage",
+      "label": "wardrobe_closed_wood_bottom_2",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wardrobe_closed_wood_26",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "kitchen_counter_left_5",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "kitchen_counter_plain_9",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "kitchen_counter_plain_10",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "kitchen_counter_cutting_board_5",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "kitchen_counter_plates_5",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "kitchen_counter_oil_bottles_5",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "kitchen_counter_potion_jars_5",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "kitchen_counter_food_5",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 16
+      },
+      "category": "plumbing",
+      "label": "kitchen_counter_sink_5",
+      "type": "plumbing"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "kitchen_counter_island_10",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "kitchen_counter_island_11",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "kitchen_counter_island_12",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 16
+      },
+      "category": "table",
+      "label": "bar_counter_wood_9",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 16
+      },
+      "category": "table",
+      "label": "bar_counter_wood_10",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "safe_iron_1",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "safe_iron_2",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 16
+      },
+      "category": "decoration",
+      "label": "tapestry_wide_7",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 16
+      },
+      "category": "decoration",
+      "label": "tapestry_wide_8",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 16
+      },
+      "category": "decoration",
+      "label": "tapestry_wide_9",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 16
+      },
+      "category": "decoration",
+      "label": "painting_tall_framed_7",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 16
+      },
+      "category": "decoration",
+      "label": "painting_tall_framed_8",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 16
+      },
+      "category": "decoration",
+      "label": "painting_tall_framed_9",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 16
+      },
+      "category": "decoration",
+      "label": "mirror_tall_top_3",
+      "type": "decoration",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "mirror_tall_r2_22",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "wardrobe_curtain_green_top_1",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wardrobe_curtain_green_23",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "wardrobe_curtain_green_top_2",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wardrobe_curtain_green_24",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "wardrobe_double_wood_top_1",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wardrobe_double_wood_25",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "wardrobe_double_wood_top_2",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wardrobe_double_wood_26",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "kitchen_counter_left_6",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "kitchen_counter_plain_11",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "kitchen_counter_plain_12",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "kitchen_counter_cutting_board_6",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "kitchen_counter_plates_6",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "kitchen_counter_oil_bottles_6",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "kitchen_counter_potion_jars_6",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "kitchen_counter_food_6",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 17
+      },
+      "category": "plumbing",
+      "label": "kitchen_counter_sink_6",
+      "type": "plumbing"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "kitchen_counter_island_13",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "kitchen_counter_island_14",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "kitchen_counter_island_15",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 17
+      },
+      "category": "table",
+      "label": "bar_counter_wood_11",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 17
+      },
+      "category": "table",
+      "label": "bar_counter_wood_12",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "safe_iron_3",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "safe_iron_4",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 17
+      },
+      "category": "decoration",
+      "label": "tapestry_wide_10",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 17
+      },
+      "category": "decoration",
+      "label": "tapestry_wide_11",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 17
+      },
+      "category": "decoration",
+      "label": "tapestry_wide_12",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 17
+      },
+      "category": "decoration",
+      "label": "painting_tall_framed_10",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 17
+      },
+      "category": "decoration",
+      "label": "painting_tall_framed_11",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 17
+      },
+      "category": "decoration",
+      "label": "painting_tall_framed_12",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 17
+      },
+      "category": "decoration",
+      "label": "mirror_tall_bottom_3",
+      "type": "decoration",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "mirror_tall_r2_22",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "wardrobe_curtain_green_bottom_1",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wardrobe_curtain_green_23",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "wardrobe_curtain_green_bottom_2",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wardrobe_curtain_green_24",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "wardrobe_double_wood_bottom_1",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wardrobe_double_wood_25",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "wardrobe_double_wood_bottom_2",
+      "type": "storage",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wardrobe_double_wood_26",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    }
+  ]
+}

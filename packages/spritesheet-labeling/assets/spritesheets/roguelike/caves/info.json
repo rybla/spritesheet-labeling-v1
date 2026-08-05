@@ -1,0 +1,4992 @@
+{
+  "size": 16,
+  "margin": 1,
+  "labels": [
+    {
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "category": "rock",
+      "label": "stalagmite_dirt_1",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 0
+      },
+      "category": "rock",
+      "label": "stalagmite_dirt_2",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 0
+      },
+      "category": "rock",
+      "label": "stalagmite_dirt_3",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 0
+      },
+      "category": "rock",
+      "label": "stalagmite_dirt_4",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 0
+      },
+      "category": "rock",
+      "label": "stalagmite_mossy_1",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 0
+      },
+      "category": "rock",
+      "label": "stalagmite_mossy_2",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 0
+      },
+      "category": "rock",
+      "label": "stalagmite_mossy_3",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 0
+      },
+      "category": "rock",
+      "label": "stalagmite_mossy_4",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 0
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_top_1",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 0
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_top_2",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 0
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_top_3",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 0
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_top_4",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 0
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_top_5",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 0
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_top_6",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 0
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_top_7",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 0
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_top_8",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 0
+      },
+      "category": "wall",
+      "label": "grey_stone_arch_top_1",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 0
+      },
+      "category": "wall",
+      "label": "grey_stone_arch_top_2",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 0
+      },
+      "category": "wall",
+      "label": "grey_stone_arch_top_3",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 0
+      },
+      "category": "wall",
+      "label": "grey_stone_arch_top_4",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 0
+      },
+      "category": "wall",
+      "label": "grey_stone_arch_top_5",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 0
+      },
+      "category": "door",
+      "label": "arched_door_left_1",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "arched_door_r0_c21",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 0
+      },
+      "category": "door",
+      "label": "arched_door_right_1",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "arched_door_r0_c21",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 0
+      },
+      "category": "door",
+      "label": "arched_door_left_2",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "arched_door_r0_c23",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 0
+      },
+      "category": "door",
+      "label": "arched_door_right_2",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "arched_door_r0_c23",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 0
+      },
+      "category": "door",
+      "label": "arched_door_left_3",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "arched_door_r0_c25",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 0
+      },
+      "category": "door",
+      "label": "arched_door_right_3",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "arched_door_r0_c25",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 0
+      },
+      "category": "door",
+      "label": "arched_door_left_4",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "arched_door_r0_c27",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 0
+      },
+      "category": "door",
+      "label": "arched_door_right_4",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "arched_door_r0_c27",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 1
+      },
+      "category": "rock",
+      "label": "stalagmite_dirt_5",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 1
+      },
+      "category": "rock",
+      "label": "stalagmite_dirt_6",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 1
+      },
+      "category": "rock",
+      "label": "stalagmite_dirt_7",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 1
+      },
+      "category": "rock",
+      "label": "stalagmite_dirt_8",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 1
+      },
+      "category": "rock",
+      "label": "stalagmite_mossy_5",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 1
+      },
+      "category": "rock",
+      "label": "stalagmite_mossy_6",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 1
+      },
+      "category": "rock",
+      "label": "stalagmite_mossy_7",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 1
+      },
+      "category": "rock",
+      "label": "stalagmite_mossy_8",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 1
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_top_9",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 1
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_top_10",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 1
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_top_11",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 1
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_top_12",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 1
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_top_13",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 1
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_top_14",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 1
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_top_15",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 1
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_top_16",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 1
+      },
+      "category": "wall",
+      "label": "grey_stone_arch_top_6",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 1
+      },
+      "category": "wall",
+      "label": "grey_stone_arch_top_7",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 1
+      },
+      "category": "wall",
+      "label": "grey_stone_arch_top_8",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 1
+      },
+      "category": "wall",
+      "label": "grey_stone_arch_top_9",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 1
+      },
+      "category": "wall",
+      "label": "grey_stone_arch_top_10",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 1
+      },
+      "category": "door",
+      "label": "arched_door_left_5",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "arched_door_r1_c21",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 1
+      },
+      "category": "door",
+      "label": "arched_door_right_5",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "arched_door_r1_c21",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 1
+      },
+      "category": "door",
+      "label": "arched_door_left_6",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "arched_door_r1_c23",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 1
+      },
+      "category": "door",
+      "label": "arched_door_right_6",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "arched_door_r1_c23",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 1
+      },
+      "category": "door",
+      "label": "arched_door_left_7",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "arched_door_r1_c25",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 1
+      },
+      "category": "door",
+      "label": "arched_door_right_7",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "arched_door_r1_c25",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 1
+      },
+      "category": "door",
+      "label": "arched_door_left_8",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "arched_door_r1_c27",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 1
+      },
+      "category": "door",
+      "label": "arched_door_right_8",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "arched_door_r1_c27",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 2
+      },
+      "category": "decoration",
+      "label": "bones_1",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 2
+      },
+      "category": "decoration",
+      "label": "bones_2",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 2
+      },
+      "category": "decoration",
+      "label": "bones_3",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 2
+      },
+      "category": "decoration",
+      "label": "bones_4",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 2
+      },
+      "category": "rock",
+      "label": "pebbles_1",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 2
+      },
+      "category": "rock",
+      "label": "pebbles_2",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 2
+      },
+      "category": "rock",
+      "label": "pebbles_3",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 2
+      },
+      "category": "rock",
+      "label": "pebbles_4",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 2
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_1",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 2
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_2",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 2
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_3",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 2
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_4",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 2
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_5",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 2
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_6",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 2
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_7",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 2
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_8",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 2
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_brick_1",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 2
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_brick_2",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 2
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_brick_3",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 2
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_brick_4",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 2
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_brick_5",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 2
+      },
+      "category": "door",
+      "label": "stone_archway_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 2
+      },
+      "category": "door",
+      "label": "stone_archway_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 2
+      },
+      "category": "door",
+      "label": "stone_archway_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 2
+      },
+      "category": "door",
+      "label": "stone_archway_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 2
+      },
+      "category": "door",
+      "label": "stone_archway_5",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 2
+      },
+      "category": "door",
+      "label": "stone_archway_6",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 2
+      },
+      "category": "door",
+      "label": "stone_archway_7",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 2
+      },
+      "category": "door",
+      "label": "stone_archway_8",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 3
+      },
+      "category": "plant",
+      "label": "cave_mushroom_1",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 3
+      },
+      "category": "plant",
+      "label": "cave_mushroom_2",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 3
+      },
+      "category": "plant",
+      "label": "cave_mushroom_3",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 3
+      },
+      "category": "plant",
+      "label": "cave_mushroom_4",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 3
+      },
+      "category": "root",
+      "label": "cave_vine_top_1",
+      "type": "root",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "cave_vine_col_4",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 3
+      },
+      "category": "root",
+      "label": "cave_vine_top_2",
+      "type": "root",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "cave_vine_col_5",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 3
+      },
+      "category": "structure",
+      "label": "wood_support_top_1",
+      "type": "barrier",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wood_support_col_6",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 3
+      },
+      "category": "structure",
+      "label": "wood_support_top_2",
+      "type": "barrier",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wood_support_col_7",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 3
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_9",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 3
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_10",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 3
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_11",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 3
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_12",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 3
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_13",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 3
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_14",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 3
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_15",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 3
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_16",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 3
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_brick_6",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 3
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_brick_7",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 3
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_brick_8",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 3
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_brick_9",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 3
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_brick_10",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 3
+      },
+      "category": "door",
+      "label": "stone_archway_9",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 3
+      },
+      "category": "door",
+      "label": "stone_archway_10",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 3
+      },
+      "category": "door",
+      "label": "stone_archway_11",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 3
+      },
+      "category": "door",
+      "label": "stone_archway_12",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 3
+      },
+      "category": "door",
+      "label": "stone_archway_13",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 3
+      },
+      "category": "door",
+      "label": "stone_archway_14",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 3
+      },
+      "category": "door",
+      "label": "stone_archway_15",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 3
+      },
+      "category": "door",
+      "label": "stone_archway_16",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 4
+      },
+      "category": "plant",
+      "label": "cave_mushroom_5",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 4
+      },
+      "category": "plant",
+      "label": "cave_mushroom_6",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 4
+      },
+      "category": "plant",
+      "label": "cave_mushroom_7",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 4
+      },
+      "category": "plant",
+      "label": "cave_mushroom_8",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 4
+      },
+      "category": "root",
+      "label": "cave_vine_bottom_1",
+      "type": "root",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "cave_vine_col_4",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 4
+      },
+      "category": "root",
+      "label": "cave_vine_bottom_2",
+      "type": "root",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "cave_vine_col_5",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 4
+      },
+      "category": "structure",
+      "label": "wood_support_bottom_1",
+      "type": "barrier",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wood_support_col_6",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 4
+      },
+      "category": "structure",
+      "label": "wood_support_bottom_2",
+      "type": "barrier",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wood_support_col_7",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 4
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_17",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 4
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_18",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 4
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_19",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 4
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_20",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 4
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_21",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 4
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_22",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 4
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_23",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 4
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_face_24",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 4
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_brick_11",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 4
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_brick_12",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 4
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_brick_13",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 4
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_brick_14",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 4
+      },
+      "category": "wall",
+      "label": "grey_stone_wall_brick_15",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 4
+      },
+      "category": "door",
+      "label": "stone_archway_17",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 4
+      },
+      "category": "door",
+      "label": "stone_archway_18",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 4
+      },
+      "category": "door",
+      "label": "stone_archway_19",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 4
+      },
+      "category": "door",
+      "label": "stone_archway_20",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 4
+      },
+      "category": "door",
+      "label": "stone_archway_21",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 4
+      },
+      "category": "door",
+      "label": "stone_archway_22",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 4
+      },
+      "category": "door",
+      "label": "stone_archway_23",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 4
+      },
+      "category": "door",
+      "label": "stone_archway_24",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 5
+      },
+      "category": "structure",
+      "label": "stone_pillar_top_1",
+      "type": "wall",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "stone_pillar_col_0",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 5
+      },
+      "category": "structure",
+      "label": "stone_pillar_top_2",
+      "type": "wall",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "stone_pillar_col_1",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 5
+      },
+      "category": "structure",
+      "label": "stone_pillar_top_3",
+      "type": "wall",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "stone_pillar_col_2",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 5
+      },
+      "category": "structure",
+      "label": "stone_pillar_top_4",
+      "type": "wall",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "stone_pillar_col_3",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 5
+      },
+      "category": "structure",
+      "label": "pillar_fragment_1",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 5
+      },
+      "category": "storage",
+      "label": "wooden_crate_1",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 5
+      },
+      "category": "storage",
+      "label": "wooden_crate_2",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 5
+      },
+      "category": "storage",
+      "label": "wooden_crate_3",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_top_1",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_top_2",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_top_3",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_top_4",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_top_5",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_top_6",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_top_7",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_top_8",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "brown_dirt_arch_top_1",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "brown_dirt_arch_top_2",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "brown_dirt_arch_top_3",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "brown_dirt_arch_top_4",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "brown_dirt_arch_top_5",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 5
+      },
+      "category": "door",
+      "label": "wooden_cave_door_left_1",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wooden_cave_door_r5_c21",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 5
+      },
+      "category": "door",
+      "label": "wooden_cave_door_right_1",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wooden_cave_door_r5_c21",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 5
+      },
+      "category": "door",
+      "label": "wooden_cave_door_left_2",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wooden_cave_door_r5_c23",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 5
+      },
+      "category": "door",
+      "label": "wooden_cave_door_right_2",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wooden_cave_door_r5_c23",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 5
+      },
+      "category": "door",
+      "label": "wooden_cave_door_left_3",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wooden_cave_door_r5_c25",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 5
+      },
+      "category": "door",
+      "label": "wooden_cave_door_right_3",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wooden_cave_door_r5_c25",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 5
+      },
+      "category": "door",
+      "label": "wooden_cave_door_left_4",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wooden_cave_door_r5_c27",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 5
+      },
+      "category": "door",
+      "label": "wooden_cave_door_right_4",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wooden_cave_door_r5_c27",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 6
+      },
+      "category": "structure",
+      "label": "stone_pillar_bottom_1",
+      "type": "wall",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "stone_pillar_col_0",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 6
+      },
+      "category": "structure",
+      "label": "stone_pillar_bottom_2",
+      "type": "wall",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "stone_pillar_col_1",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 6
+      },
+      "category": "structure",
+      "label": "stone_pillar_bottom_3",
+      "type": "wall",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "stone_pillar_col_2",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 6
+      },
+      "category": "structure",
+      "label": "stone_pillar_bottom_4",
+      "type": "wall",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "stone_pillar_col_3",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 6
+      },
+      "category": "structure",
+      "label": "pillar_fragment_2",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 6
+      },
+      "category": "storage",
+      "label": "wooden_crate_4",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 6
+      },
+      "category": "storage",
+      "label": "wooden_crate_5",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 6
+      },
+      "category": "storage",
+      "label": "wooden_crate_6",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_top_9",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_top_10",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_top_11",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_top_12",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_top_13",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_top_14",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_top_15",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_top_16",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "brown_dirt_arch_top_6",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "brown_dirt_arch_top_7",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "brown_dirt_arch_top_8",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "brown_dirt_arch_top_9",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "brown_dirt_arch_top_10",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 6
+      },
+      "category": "door",
+      "label": "wooden_cave_door_left_5",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wooden_cave_door_r6_c21",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 6
+      },
+      "category": "door",
+      "label": "wooden_cave_door_right_5",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wooden_cave_door_r6_c21",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 6
+      },
+      "category": "door",
+      "label": "wooden_cave_door_left_6",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wooden_cave_door_r6_c23",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 6
+      },
+      "category": "door",
+      "label": "wooden_cave_door_right_6",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wooden_cave_door_r6_c23",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 6
+      },
+      "category": "door",
+      "label": "wooden_cave_door_left_7",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wooden_cave_door_r6_c25",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 6
+      },
+      "category": "door",
+      "label": "wooden_cave_door_right_7",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wooden_cave_door_r6_c25",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 6
+      },
+      "category": "door",
+      "label": "wooden_cave_door_left_8",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wooden_cave_door_r6_c27",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 6
+      },
+      "category": "door",
+      "label": "wooden_cave_door_right_8",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "wooden_cave_door_r6_c27",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 7
+      },
+      "category": "barrier",
+      "label": "iron_cage_bars_1",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 7
+      },
+      "category": "barrier",
+      "label": "iron_cage_bars_2",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 7
+      },
+      "category": "barrier",
+      "label": "iron_cage_bars_3",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 7
+      },
+      "category": "barrier",
+      "label": "iron_cage_bars_4",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 7
+      },
+      "category": "structure",
+      "label": "mine_timber_scaffold_1",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 7
+      },
+      "category": "structure",
+      "label": "mine_timber_scaffold_2",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 7
+      },
+      "category": "structure",
+      "label": "mine_timber_scaffold_3",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 7
+      },
+      "category": "structure",
+      "label": "mine_timber_scaffold_4",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_1",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_2",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_3",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_4",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_5",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_6",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_7",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_8",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_plank_1",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_plank_2",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_plank_3",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_plank_4",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_plank_5",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 7
+      },
+      "category": "door",
+      "label": "cave_door_frame_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 7
+      },
+      "category": "door",
+      "label": "cave_door_frame_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 7
+      },
+      "category": "door",
+      "label": "cave_door_frame_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 7
+      },
+      "category": "door",
+      "label": "cave_door_frame_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 7
+      },
+      "category": "door",
+      "label": "cave_door_frame_5",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 7
+      },
+      "category": "door",
+      "label": "cave_door_frame_6",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 7
+      },
+      "category": "door",
+      "label": "cave_door_frame_7",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 7
+      },
+      "category": "door",
+      "label": "cave_door_frame_8",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 8
+      },
+      "category": "barrier",
+      "label": "iron_cage_bars_5",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 8
+      },
+      "category": "barrier",
+      "label": "iron_cage_bars_6",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 8
+      },
+      "category": "barrier",
+      "label": "iron_cage_bars_7",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 8
+      },
+      "category": "barrier",
+      "label": "iron_cage_bars_8",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 8
+      },
+      "category": "structure",
+      "label": "mine_timber_scaffold_5",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 8
+      },
+      "category": "structure",
+      "label": "mine_timber_scaffold_6",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 8
+      },
+      "category": "structure",
+      "label": "mine_timber_scaffold_7",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 8
+      },
+      "category": "structure",
+      "label": "mine_timber_scaffold_8",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_9",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_10",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_11",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_12",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_13",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_14",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_15",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_16",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_plank_6",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_plank_7",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_plank_8",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_plank_9",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_plank_10",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 8
+      },
+      "category": "door",
+      "label": "cave_door_frame_9",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 8
+      },
+      "category": "door",
+      "label": "cave_door_frame_10",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 8
+      },
+      "category": "door",
+      "label": "cave_door_frame_11",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 8
+      },
+      "category": "door",
+      "label": "cave_door_frame_12",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 8
+      },
+      "category": "door",
+      "label": "cave_door_frame_13",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 8
+      },
+      "category": "door",
+      "label": "cave_door_frame_14",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 8
+      },
+      "category": "door",
+      "label": "cave_door_frame_15",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 8
+      },
+      "category": "door",
+      "label": "cave_door_frame_16",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 9
+      },
+      "category": "barrier",
+      "label": "iron_cage_bars_9",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 9
+      },
+      "category": "barrier",
+      "label": "iron_cage_bars_10",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 9
+      },
+      "category": "barrier",
+      "label": "iron_cage_bars_11",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 9
+      },
+      "category": "barrier",
+      "label": "iron_cage_bars_12",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 9
+      },
+      "category": "structure",
+      "label": "mine_timber_scaffold_9",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 9
+      },
+      "category": "structure",
+      "label": "mine_timber_scaffold_10",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 9
+      },
+      "category": "structure",
+      "label": "mine_timber_scaffold_11",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 9
+      },
+      "category": "structure",
+      "label": "mine_timber_scaffold_12",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_17",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_18",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_19",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_20",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_21",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_22",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_23",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_face_24",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_plank_11",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_plank_12",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_plank_13",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_plank_14",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "brown_dirt_wall_plank_15",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 9
+      },
+      "category": "door",
+      "label": "cave_door_frame_17",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 9
+      },
+      "category": "door",
+      "label": "cave_door_frame_18",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 9
+      },
+      "category": "door",
+      "label": "cave_door_frame_19",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 9
+      },
+      "category": "door",
+      "label": "cave_door_frame_20",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 9
+      },
+      "category": "door",
+      "label": "cave_door_frame_21",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 9
+      },
+      "category": "door",
+      "label": "cave_door_frame_22",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 9
+      },
+      "category": "door",
+      "label": "cave_door_frame_23",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 9
+      },
+      "category": "door",
+      "label": "cave_door_frame_24",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 10
+      },
+      "category": "water-surface",
+      "label": "underground_pool_1",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 10
+      },
+      "category": "water-surface",
+      "label": "underground_pool_2",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 10
+      },
+      "category": "water-surface",
+      "label": "underground_pool_3",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 10
+      },
+      "category": "water-surface",
+      "label": "underground_pool_4",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 10
+      },
+      "category": "water-surface",
+      "label": "underground_pool_5",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 10
+      },
+      "category": "water-surface",
+      "label": "underground_pool_6",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 10
+      },
+      "category": "water-surface",
+      "label": "underground_pool_7",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 10
+      },
+      "category": "water-surface",
+      "label": "underground_pool_8",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 10
+      },
+      "category": "rock",
+      "label": "gravel_dirt_1",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 10
+      },
+      "category": "rock",
+      "label": "gravel_dirt_2",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 10
+      },
+      "category": "rock",
+      "label": "gravel_dirt_3",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 10
+      },
+      "category": "rock",
+      "label": "gravel_dirt_4",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 10
+      },
+      "category": "rock",
+      "label": "gravel_dirt_5",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 10
+      },
+      "category": "rock",
+      "label": "gravel_dirt_6",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "grey_stone_floor_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "grey_stone_floor_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "grey_stone_floor_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "grey_stone_floor_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "grey_stone_floor_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "grey_stone_floor_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 10
+      },
+      "category": "ground",
+      "label": "grey_stone_floor_7",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 10
+      },
+      "category": "structure",
+      "label": "cavern_tunnel_entrance_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 10
+      },
+      "category": "structure",
+      "label": "cavern_tunnel_entrance_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 10
+      },
+      "category": "structure",
+      "label": "cavern_tunnel_entrance_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 10
+      },
+      "category": "structure",
+      "label": "iron_gate_entrance_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 10
+      },
+      "category": "structure",
+      "label": "iron_gate_entrance_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 10
+      },
+      "category": "structure",
+      "label": "iron_gate_entrance_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 10
+      },
+      "category": "structure",
+      "label": "mine_shaft_pit_1",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 10
+      },
+      "category": "structure",
+      "label": "mine_shaft_pit_2",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 11
+      },
+      "category": "water-surface",
+      "label": "underground_pool_9",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 11
+      },
+      "category": "water-surface",
+      "label": "underground_pool_10",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 11
+      },
+      "category": "water-surface",
+      "label": "underground_pool_11",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 11
+      },
+      "category": "water-surface",
+      "label": "underground_pool_12",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 11
+      },
+      "category": "water-surface",
+      "label": "underground_pool_13",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 11
+      },
+      "category": "water-surface",
+      "label": "underground_pool_14",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 11
+      },
+      "category": "water-surface",
+      "label": "underground_pool_15",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 11
+      },
+      "category": "water-surface",
+      "label": "underground_pool_16",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 11
+      },
+      "category": "rock",
+      "label": "ore_vein_1",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 11
+      },
+      "category": "rock",
+      "label": "ore_vein_2",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 11
+      },
+      "category": "rock",
+      "label": "ore_vein_3",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 11
+      },
+      "category": "rock",
+      "label": "ore_vein_4",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 11
+      },
+      "category": "rock",
+      "label": "ore_vein_5",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 11
+      },
+      "category": "rock",
+      "label": "ore_vein_6",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "grey_stone_floor_8",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "grey_stone_floor_9",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "grey_stone_floor_10",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "grey_stone_floor_11",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "grey_stone_floor_12",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "grey_stone_floor_13",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 11
+      },
+      "category": "ground",
+      "label": "grey_stone_floor_14",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 11
+      },
+      "category": "structure",
+      "label": "cavern_tunnel_entrance_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 11
+      },
+      "category": "structure",
+      "label": "cavern_tunnel_entrance_5",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 11
+      },
+      "category": "structure",
+      "label": "cavern_tunnel_entrance_6",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 11
+      },
+      "category": "structure",
+      "label": "iron_gate_entrance_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 11
+      },
+      "category": "structure",
+      "label": "iron_gate_entrance_5",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 11
+      },
+      "category": "structure",
+      "label": "iron_gate_entrance_6",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 11
+      },
+      "category": "structure",
+      "label": "mine_shaft_pit_3",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 11
+      },
+      "category": "structure",
+      "label": "mine_shaft_pit_4",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 12
+      },
+      "category": "water-surface",
+      "label": "underground_pool_17",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 12
+      },
+      "category": "water-surface",
+      "label": "underground_pool_18",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 12
+      },
+      "category": "water-surface",
+      "label": "underground_pool_19",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 12
+      },
+      "category": "water-surface",
+      "label": "underground_pool_20",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 12
+      },
+      "category": "water-surface",
+      "label": "underground_pool_21",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 12
+      },
+      "category": "water-surface",
+      "label": "underground_pool_22",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 12
+      },
+      "category": "water-surface",
+      "label": "underground_pool_23",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 12
+      },
+      "category": "water-surface",
+      "label": "underground_pool_24",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 12
+      },
+      "category": "rock",
+      "label": "crystal_cluster_1",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 12
+      },
+      "category": "rock",
+      "label": "crystal_cluster_2",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 12
+      },
+      "category": "rock",
+      "label": "crystal_cluster_3",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 12
+      },
+      "category": "rock",
+      "label": "crystal_cluster_4",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 12
+      },
+      "category": "rock",
+      "label": "crystal_cluster_5",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 12
+      },
+      "category": "rock",
+      "label": "crystal_cluster_6",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 12
+      },
+      "category": "ground",
+      "label": "brown_dirt_floor_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 12
+      },
+      "category": "ground",
+      "label": "brown_dirt_floor_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 12
+      },
+      "category": "ground",
+      "label": "brown_dirt_floor_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 12
+      },
+      "category": "ground",
+      "label": "brown_dirt_floor_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 12
+      },
+      "category": "ground",
+      "label": "brown_dirt_floor_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 12
+      },
+      "category": "ground",
+      "label": "brown_dirt_floor_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 12
+      },
+      "category": "ground",
+      "label": "brown_dirt_floor_7",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 12
+      },
+      "category": "structure",
+      "label": "cavern_tunnel_entrance_7",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 12
+      },
+      "category": "structure",
+      "label": "cavern_tunnel_entrance_8",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 12
+      },
+      "category": "structure",
+      "label": "cavern_tunnel_entrance_9",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 12
+      },
+      "category": "structure",
+      "label": "iron_gate_entrance_7",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 12
+      },
+      "category": "structure",
+      "label": "iron_gate_entrance_8",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 12
+      },
+      "category": "structure",
+      "label": "iron_gate_entrance_9",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 12
+      },
+      "category": "structure",
+      "label": "mine_shaft_pit_5",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 12
+      },
+      "category": "structure",
+      "label": "mine_shaft_pit_6",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 13
+      },
+      "category": "water-surface",
+      "label": "underground_pool_25",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 13
+      },
+      "category": "water-surface",
+      "label": "underground_pool_26",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 13
+      },
+      "category": "water-surface",
+      "label": "underground_pool_27",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 13
+      },
+      "category": "water-surface",
+      "label": "underground_pool_28",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 13
+      },
+      "category": "water-surface",
+      "label": "underground_pool_29",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 13
+      },
+      "category": "water-surface",
+      "label": "underground_pool_30",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 13
+      },
+      "category": "water-surface",
+      "label": "underground_pool_31",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 13
+      },
+      "category": "water-surface",
+      "label": "underground_pool_32",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 13
+      },
+      "category": "rock",
+      "label": "crystal_cluster_7",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 13
+      },
+      "category": "rock",
+      "label": "crystal_cluster_8",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 13
+      },
+      "category": "rock",
+      "label": "crystal_cluster_9",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 13
+      },
+      "category": "rock",
+      "label": "crystal_cluster_10",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 13
+      },
+      "category": "rock",
+      "label": "crystal_cluster_11",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 13
+      },
+      "category": "rock",
+      "label": "crystal_cluster_12",
+      "type": "rock"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 13
+      },
+      "category": "ground",
+      "label": "brown_dirt_floor_8",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 13
+      },
+      "category": "ground",
+      "label": "brown_dirt_floor_9",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 13
+      },
+      "category": "ground",
+      "label": "brown_dirt_floor_10",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 13
+      },
+      "category": "ground",
+      "label": "brown_dirt_floor_11",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 13
+      },
+      "category": "ground",
+      "label": "brown_dirt_floor_12",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 13
+      },
+      "category": "ground",
+      "label": "brown_dirt_floor_13",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 13
+      },
+      "category": "ground",
+      "label": "brown_dirt_floor_14",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 13
+      },
+      "category": "structure",
+      "label": "cavern_tunnel_entrance_10",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 13
+      },
+      "category": "structure",
+      "label": "cavern_tunnel_entrance_11",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 13
+      },
+      "category": "structure",
+      "label": "cavern_tunnel_entrance_12",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 13
+      },
+      "category": "structure",
+      "label": "iron_gate_entrance_10",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 13
+      },
+      "category": "structure",
+      "label": "iron_gate_entrance_11",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 13
+      },
+      "category": "structure",
+      "label": "iron_gate_entrance_12",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 13
+      },
+      "category": "structure",
+      "label": "mine_shaft_pit_7",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 13
+      },
+      "category": "structure",
+      "label": "mine_shaft_pit_8",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 14
+      },
+      "category": "water-surface",
+      "label": "underground_stream_1",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 14
+      },
+      "category": "water-surface",
+      "label": "underground_stream_2",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 14
+      },
+      "category": "water-surface",
+      "label": "underground_stream_3",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 14
+      },
+      "category": "water-surface",
+      "label": "underground_stream_4",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 14
+      },
+      "category": "water-surface",
+      "label": "underground_stream_5",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 14
+      },
+      "category": "water-surface",
+      "label": "underground_stream_6",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 14
+      },
+      "category": "water-surface",
+      "label": "underground_stream_7",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 14
+      },
+      "category": "water-surface",
+      "label": "underground_stream_8",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 14
+      },
+      "category": "item",
+      "label": "mining_pickaxe_bones_1",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 14
+      },
+      "category": "item",
+      "label": "mining_pickaxe_bones_2",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 14
+      },
+      "category": "item",
+      "label": "mining_pickaxe_bones_3",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 14
+      },
+      "category": "item",
+      "label": "mining_pickaxe_bones_4",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 14
+      },
+      "category": "item",
+      "label": "mining_pickaxe_bones_5",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 14
+      },
+      "category": "item",
+      "label": "mining_pickaxe_bones_6",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 14
+      },
+      "category": "ground",
+      "label": "sand_floor_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 14
+      },
+      "category": "ground",
+      "label": "sand_floor_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 14
+      },
+      "category": "ground",
+      "label": "sand_floor_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 14
+      },
+      "category": "ground",
+      "label": "sand_floor_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 14
+      },
+      "category": "ground",
+      "label": "sand_floor_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 14
+      },
+      "category": "ground",
+      "label": "sand_floor_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 14
+      },
+      "category": "ground",
+      "label": "sand_floor_7",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 14
+      },
+      "category": "door",
+      "label": "large_wooden_arch_door_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 14
+      },
+      "category": "door",
+      "label": "large_wooden_arch_door_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 14
+      },
+      "category": "door",
+      "label": "large_wooden_arch_door_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 14
+      },
+      "category": "door",
+      "label": "large_stone_arch_door_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 14
+      },
+      "category": "door",
+      "label": "large_stone_arch_door_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 14
+      },
+      "category": "door",
+      "label": "large_stone_arch_door_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 14
+      },
+      "category": "stairs",
+      "label": "wooden_mine_ladder_1",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 14
+      },
+      "category": "stairs",
+      "label": "wooden_mine_ladder_2",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 15
+      },
+      "category": "water-surface",
+      "label": "underground_stream_9",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 15
+      },
+      "category": "water-surface",
+      "label": "underground_stream_10",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 15
+      },
+      "category": "water-surface",
+      "label": "underground_stream_11",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 15
+      },
+      "category": "water-surface",
+      "label": "underground_stream_12",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 15
+      },
+      "category": "water-surface",
+      "label": "underground_stream_13",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 15
+      },
+      "category": "water-surface",
+      "label": "underground_stream_14",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 15
+      },
+      "category": "water-surface",
+      "label": "underground_stream_15",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 15
+      },
+      "category": "water-surface",
+      "label": "underground_stream_16",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 15
+      },
+      "category": "item",
+      "label": "mining_loot_supplies_1",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 15
+      },
+      "category": "item",
+      "label": "mining_loot_supplies_2",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 15
+      },
+      "category": "item",
+      "label": "mining_loot_supplies_3",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 15
+      },
+      "category": "item",
+      "label": "mining_loot_supplies_4",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 15
+      },
+      "category": "item",
+      "label": "mining_loot_supplies_5",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 15
+      },
+      "category": "item",
+      "label": "mining_loot_supplies_6",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 15
+      },
+      "category": "ground",
+      "label": "sand_floor_8",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 15
+      },
+      "category": "ground",
+      "label": "sand_floor_9",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 15
+      },
+      "category": "ground",
+      "label": "sand_floor_10",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 15
+      },
+      "category": "ground",
+      "label": "sand_floor_11",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 15
+      },
+      "category": "ground",
+      "label": "sand_floor_12",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 15
+      },
+      "category": "ground",
+      "label": "sand_floor_13",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 15
+      },
+      "category": "ground",
+      "label": "sand_floor_14",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 15
+      },
+      "category": "door",
+      "label": "large_wooden_arch_door_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 15
+      },
+      "category": "door",
+      "label": "large_wooden_arch_door_5",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 15
+      },
+      "category": "door",
+      "label": "large_wooden_arch_door_6",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 15
+      },
+      "category": "door",
+      "label": "large_stone_arch_door_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 15
+      },
+      "category": "door",
+      "label": "large_stone_arch_door_5",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 15
+      },
+      "category": "door",
+      "label": "large_stone_arch_door_6",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 15
+      },
+      "category": "stairs",
+      "label": "wooden_mine_ladder_3",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 15
+      },
+      "category": "stairs",
+      "label": "wooden_mine_ladder_4",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 16
+      },
+      "category": "water-surface",
+      "label": "underground_stream_17",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 16
+      },
+      "category": "water-surface",
+      "label": "underground_stream_18",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 16
+      },
+      "category": "water-surface",
+      "label": "underground_stream_19",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 16
+      },
+      "category": "water-surface",
+      "label": "underground_stream_20",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 16
+      },
+      "category": "water-surface",
+      "label": "underground_stream_21",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 16
+      },
+      "category": "water-surface",
+      "label": "underground_stream_22",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 16
+      },
+      "category": "water-surface",
+      "label": "underground_stream_23",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 16
+      },
+      "category": "water-surface",
+      "label": "underground_stream_24",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 16
+      },
+      "category": "mechanism",
+      "label": "minecart_track_1",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 16
+      },
+      "category": "mechanism",
+      "label": "minecart_track_2",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 16
+      },
+      "category": "mechanism",
+      "label": "minecart_track_3",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 16
+      },
+      "category": "structure",
+      "label": "mine_post_1",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 16
+      },
+      "category": "item",
+      "label": "iron_nugget_1",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 16
+      },
+      "category": "item",
+      "label": "iron_nugget_2",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 16
+      },
+      "category": "ground",
+      "label": "slate_floor_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 16
+      },
+      "category": "ground",
+      "label": "slate_floor_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 16
+      },
+      "category": "ground",
+      "label": "slate_floor_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 16
+      },
+      "category": "ground",
+      "label": "slate_floor_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 16
+      },
+      "category": "ground",
+      "label": "slate_floor_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 16
+      },
+      "category": "ground",
+      "label": "slate_floor_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 16
+      },
+      "category": "ground",
+      "label": "slate_floor_7",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 16
+      },
+      "category": "door",
+      "label": "wooden_door_frame_bottom_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 16
+      },
+      "category": "door",
+      "label": "wooden_door_frame_bottom_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 16
+      },
+      "category": "door",
+      "label": "wooden_door_frame_bottom_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 16
+      },
+      "category": "door",
+      "label": "stone_door_frame_bottom_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 16
+      },
+      "category": "door",
+      "label": "stone_door_frame_bottom_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 16
+      },
+      "category": "door",
+      "label": "stone_door_frame_bottom_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 16
+      },
+      "category": "stairs",
+      "label": "wooden_mine_ladder_bottom_1",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 16
+      },
+      "category": "stairs",
+      "label": "wooden_mine_ladder_bottom_2",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 17
+      },
+      "category": "water-surface",
+      "label": "underground_stream_25",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 17
+      },
+      "category": "water-surface",
+      "label": "underground_stream_26",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 17
+      },
+      "category": "water-surface",
+      "label": "underground_stream_27",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 17
+      },
+      "category": "water-surface",
+      "label": "underground_stream_28",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 17
+      },
+      "category": "water-surface",
+      "label": "underground_stream_29",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 17
+      },
+      "category": "water-surface",
+      "label": "underground_stream_30",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 17
+      },
+      "category": "water-surface",
+      "label": "underground_stream_31",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 17
+      },
+      "category": "water-surface",
+      "label": "underground_stream_32",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 17
+      },
+      "category": "mechanism",
+      "label": "minecart_track_4",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 17
+      },
+      "category": "mechanism",
+      "label": "minecart_track_5",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 17
+      },
+      "category": "mechanism",
+      "label": "minecart_track_6",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 17
+      },
+      "category": "structure",
+      "label": "mine_post_2",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 17
+      },
+      "category": "lighting",
+      "label": "burning_brazier_1",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 17
+      },
+      "category": "lighting",
+      "label": "burning_brazier_2",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 17
+      },
+      "category": "ground",
+      "label": "slate_floor_8",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 17
+      },
+      "category": "ground",
+      "label": "slate_floor_9",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 17
+      },
+      "category": "ground",
+      "label": "slate_floor_10",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 17
+      },
+      "category": "ground",
+      "label": "slate_floor_11",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 17
+      },
+      "category": "ground",
+      "label": "slate_floor_12",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 17
+      },
+      "category": "ground",
+      "label": "slate_floor_13",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 17
+      },
+      "category": "ground",
+      "label": "slate_floor_14",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 17
+      },
+      "category": "door",
+      "label": "wooden_door_frame_bottom_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 17
+      },
+      "category": "door",
+      "label": "wooden_door_frame_bottom_5",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 17
+      },
+      "category": "door",
+      "label": "wooden_door_frame_bottom_6",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 17
+      },
+      "category": "door",
+      "label": "stone_door_frame_bottom_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 17
+      },
+      "category": "door",
+      "label": "stone_door_frame_bottom_5",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 17
+      },
+      "category": "door",
+      "label": "stone_door_frame_bottom_6",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 17
+      },
+      "category": "stairs",
+      "label": "wooden_mine_ladder_bottom_3",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 17
+      },
+      "category": "stairs",
+      "label": "wooden_mine_ladder_bottom_4",
+      "type": "stairs"
+    }
+  ]
+}

@@ -1,0 +1,9938 @@
+{
+  "size": 16,
+  "margin": 1,
+  "labels": [
+    {
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "red_roof_1",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "red_roof_2",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "red_roof_3",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "red_roof_4",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "red_roof_5",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "red_roof_6",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "red_roof_7",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "red_roof_8",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "slate_roof_1",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "slate_roof_2",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "slate_roof_3",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "slate_roof_4",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "slate_roof_5",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "slate_roof_6",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "slate_roof_7",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "slate_roof_8",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "metal_roof_1",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "metal_roof_2",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "metal_roof_3",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "metal_roof_4",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "metal_roof_5",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "metal_roof_6",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "metal_roof_7",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "metal_roof_8",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "sandstone_roof_1",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "sandstone_roof_2",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "sandstone_roof_3",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "sandstone_roof_4",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "sandstone_roof_5",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "sandstone_roof_6",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "sandstone_roof_7",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "sandstone_roof_8",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "grass_roof_1",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "grass_roof_2",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 0
+      },
+      "category": "roof",
+      "label": "grass_roof_3",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 0
+      },
+      "category": "machinery",
+      "label": "rooftop_hvac_1",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 0
+      },
+      "category": "machinery",
+      "label": "rooftop_hvac_2",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "red_roof_9",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "red_roof_10",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "red_roof_11",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "red_roof_12",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "red_roof_13",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "red_roof_14",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "red_roof_15",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "red_roof_16",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "slate_roof_9",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "slate_roof_10",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "slate_roof_11",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "slate_roof_12",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "slate_roof_13",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "slate_roof_14",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "slate_roof_15",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "slate_roof_16",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "metal_roof_9",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "metal_roof_10",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "metal_roof_11",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "metal_roof_12",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "metal_roof_13",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "metal_roof_14",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "metal_roof_15",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "metal_roof_16",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "sandstone_roof_9",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "sandstone_roof_10",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "sandstone_roof_11",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "sandstone_roof_12",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "sandstone_roof_13",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "sandstone_roof_14",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "sandstone_roof_15",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "sandstone_roof_16",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "grass_roof_4",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "grass_roof_5",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 1
+      },
+      "category": "roof",
+      "label": "grass_roof_6",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 1
+      },
+      "category": "machinery",
+      "label": "rooftop_hvac_3",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 1
+      },
+      "category": "machinery",
+      "label": "rooftop_hvac_4",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "red_roof_17",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "red_roof_18",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "red_roof_19",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "red_roof_20",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "red_roof_21",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "red_roof_22",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "red_roof_23",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "red_roof_24",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "slate_roof_17",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "slate_roof_18",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "slate_roof_19",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "slate_roof_20",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "slate_roof_21",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "slate_roof_22",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "slate_roof_23",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "slate_roof_24",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "metal_roof_17",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "metal_roof_18",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "metal_roof_19",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "metal_roof_20",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "metal_roof_21",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "metal_roof_22",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "metal_roof_23",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "metal_roof_24",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "sandstone_roof_17",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "sandstone_roof_18",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "sandstone_roof_19",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "sandstone_roof_20",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "sandstone_roof_21",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "sandstone_roof_22",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "sandstone_roof_23",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "sandstone_roof_24",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "grass_roof_7",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "grass_roof_8",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 2
+      },
+      "category": "roof",
+      "label": "grass_roof_9",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 2
+      },
+      "category": "machinery",
+      "label": "rooftop_vent_1",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 2
+      },
+      "category": "machinery",
+      "label": "rooftop_vent_2",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "red_roof_25",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "red_roof_26",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "red_roof_27",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "red_roof_28",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "red_roof_29",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "red_roof_30",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "red_roof_31",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "red_roof_32",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "slate_roof_25",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "slate_roof_26",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "slate_roof_27",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "slate_roof_28",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "slate_roof_29",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "slate_roof_30",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "slate_roof_31",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "slate_roof_32",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "metal_roof_25",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "metal_roof_26",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "metal_roof_27",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "metal_roof_28",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "metal_roof_29",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "metal_roof_30",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "metal_roof_31",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "metal_roof_32",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "sandstone_roof_25",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "sandstone_roof_26",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "sandstone_roof_27",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "sandstone_roof_28",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "sandstone_roof_29",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "sandstone_roof_30",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "sandstone_roof_31",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 3
+      },
+      "category": "roof",
+      "label": "sandstone_roof_32",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 3
+      },
+      "category": "storage",
+      "label": "rooftop_container_1",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 3
+      },
+      "category": "storage",
+      "label": "rooftop_container_2",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 3
+      },
+      "category": "storage",
+      "label": "rooftop_container_3",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 3
+      },
+      "category": "machinery",
+      "label": "rooftop_vent_3",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 3
+      },
+      "category": "machinery",
+      "label": "rooftop_vent_4",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 4
+      },
+      "category": "structure",
+      "label": "steel_beam_1",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 4
+      },
+      "category": "structure",
+      "label": "steel_beam_2",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 4
+      },
+      "category": "structure",
+      "label": "steel_beam_3",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 4
+      },
+      "category": "structure",
+      "label": "steel_beam_4",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 4
+      },
+      "category": "structure",
+      "label": "steel_beam_5",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 4
+      },
+      "category": "structure",
+      "label": "steel_beam_6",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 4
+      },
+      "category": "structure",
+      "label": "steel_beam_7",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 4
+      },
+      "category": "structure",
+      "label": "steel_beam_8",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 4
+      },
+      "category": "structure",
+      "label": "steel_beam_9",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 4
+      },
+      "category": "structure",
+      "label": "steel_beam_10",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 4
+      },
+      "category": "structure",
+      "label": "steel_beam_11",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 4
+      },
+      "category": "structure",
+      "label": "steel_beam_12",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 4
+      },
+      "category": "window",
+      "label": "green_glass_window_1",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 4
+      },
+      "category": "window",
+      "label": "green_glass_window_2",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 4
+      },
+      "category": "window",
+      "label": "green_glass_window_3",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 4
+      },
+      "category": "window",
+      "label": "green_glass_window_4",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 4
+      },
+      "category": "door",
+      "label": "arched_entrance_top_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 4
+      },
+      "category": "door",
+      "label": "arched_entrance_top_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 4
+      },
+      "category": "stairs",
+      "label": "entrance_stairs_1",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 4
+      },
+      "category": "stairs",
+      "label": "entrance_stairs_2",
+      "type": "stairs"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 4
+      },
+      "category": "door",
+      "label": "metal_garage_door_1",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "metal_garage_door_20",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 4
+      },
+      "category": "door",
+      "label": "metal_garage_door_2",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "metal_garage_door_21",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 4
+      },
+      "category": "door",
+      "label": "metal_garage_door_3",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "metal_garage_door_22",
+        "orientation": "vertical",
+        "end": "top"
+      }
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 4
+      },
+      "category": "utility",
+      "label": "electric_meter_box_1",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 4
+      },
+      "category": "market",
+      "label": "market_stall_small_1",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 4
+      },
+      "category": "ground",
+      "label": "green_tile_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 4
+      },
+      "category": "water",
+      "label": "city_pool_1",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 4
+      },
+      "category": "water",
+      "label": "city_pool_2",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 4
+      },
+      "category": "water",
+      "label": "city_pool_3",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 4
+      },
+      "category": "water",
+      "label": "city_pool_4",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 4
+      },
+      "category": "water",
+      "label": "city_pool_5",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 4
+      },
+      "category": "vegetation",
+      "label": "green_planter_box_1",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 4
+      },
+      "category": "vegetation",
+      "label": "green_planter_box_2",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 4
+      },
+      "category": "vegetation",
+      "label": "green_planter_box_3",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 4
+      },
+      "category": "vegetation",
+      "label": "teal_planter_box_1",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 4
+      },
+      "category": "vegetation",
+      "label": "teal_planter_box_2",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 4
+      },
+      "category": "vegetation",
+      "label": "teal_planter_box_3",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "red_brick_wall_1",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "red_brick_wall_2",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "red_brick_wall_3",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "red_brick_wall_4",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "concrete_wall_1",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "concrete_wall_2",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "concrete_wall_3",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "concrete_wall_4",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "tan_wall_1",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "tan_wall_2",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "tan_wall_3",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 5
+      },
+      "category": "wall",
+      "label": "tan_wall_4",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 5
+      },
+      "category": "window",
+      "label": "blue_glass_window_1",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 5
+      },
+      "category": "window",
+      "label": "blue_glass_window_2",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 5
+      },
+      "category": "window",
+      "label": "blue_glass_window_3",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 5
+      },
+      "category": "window",
+      "label": "blue_glass_window_4",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 5
+      },
+      "category": "door",
+      "label": "glass_entrance_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 5
+      },
+      "category": "door",
+      "label": "glass_entrance_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 5
+      },
+      "category": "door",
+      "label": "glass_entrance_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 5
+      },
+      "category": "door",
+      "label": "glass_entrance_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 5
+      },
+      "category": "door",
+      "label": "metal_garage_door_4",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "metal_garage_door_20"
+      }
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 5
+      },
+      "category": "door",
+      "label": "metal_garage_door_5",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "metal_garage_door_21"
+      }
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 5
+      },
+      "category": "door",
+      "label": "metal_garage_door_6",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "metal_garage_door_22"
+      }
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 5
+      },
+      "category": "utility",
+      "label": "electric_meter_box_2",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 5
+      },
+      "category": "market",
+      "label": "market_stall_small_2",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 5
+      },
+      "category": "market",
+      "label": "market_stall_small_3",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 5
+      },
+      "category": "water",
+      "label": "city_pool_6",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 5
+      },
+      "category": "water",
+      "label": "city_pool_7",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 5
+      },
+      "category": "water",
+      "label": "city_pool_8",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 5
+      },
+      "category": "water",
+      "label": "city_pool_9",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 5
+      },
+      "category": "water",
+      "label": "city_pool_10",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 5
+      },
+      "category": "vegetation",
+      "label": "green_planter_box_4",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 5
+      },
+      "category": "vegetation",
+      "label": "green_planter_box_5",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 5
+      },
+      "category": "vegetation",
+      "label": "green_planter_box_6",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 5
+      },
+      "category": "vegetation",
+      "label": "teal_planter_box_4",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 5
+      },
+      "category": "vegetation",
+      "label": "teal_planter_box_5",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 5
+      },
+      "category": "vegetation",
+      "label": "teal_planter_box_6",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "red_brick_wall_5",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "red_brick_wall_6",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "red_brick_wall_7",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "red_brick_wall_8",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "concrete_wall_5",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "concrete_wall_6",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "concrete_wall_7",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "concrete_wall_8",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "tan_wall_5",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "tan_wall_6",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "tan_wall_7",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 6
+      },
+      "category": "wall",
+      "label": "tan_wall_8",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 6
+      },
+      "category": "window",
+      "label": "glass_panel_window_1",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 6
+      },
+      "category": "window",
+      "label": "glass_panel_window_2",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 6
+      },
+      "category": "window",
+      "label": "glass_panel_window_3",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 6
+      },
+      "category": "window",
+      "label": "glass_panel_window_4",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 6
+      },
+      "category": "door",
+      "label": "glass_entrance_5",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 6
+      },
+      "category": "door",
+      "label": "glass_entrance_6",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 6
+      },
+      "category": "door",
+      "label": "glass_entrance_7",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 6
+      },
+      "category": "door",
+      "label": "glass_entrance_8",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 6
+      },
+      "category": "door",
+      "label": "metal_garage_door_7",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "metal_garage_door_20",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 6
+      },
+      "category": "door",
+      "label": "metal_garage_door_8",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "metal_garage_door_21",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 6
+      },
+      "category": "door",
+      "label": "metal_garage_door_9",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "metal_garage_door_22",
+        "orientation": "vertical",
+        "end": "bottom"
+      }
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 6
+      },
+      "category": "utility",
+      "label": "electric_meter_box_3",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 6
+      },
+      "category": "market",
+      "label": "market_stall_small_4",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 6
+      },
+      "category": "market",
+      "label": "market_stall_small_5",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 6
+      },
+      "category": "water",
+      "label": "city_pool_11",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 6
+      },
+      "category": "water",
+      "label": "city_pool_12",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 6
+      },
+      "category": "water",
+      "label": "city_pool_13",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 6
+      },
+      "category": "water",
+      "label": "city_pool_14",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 6
+      },
+      "category": "water",
+      "label": "city_pool_15",
+      "type": "water-surface"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 6
+      },
+      "category": "vegetation",
+      "label": "green_planter_box_7",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 6
+      },
+      "category": "vegetation",
+      "label": "green_planter_box_8",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 6
+      },
+      "category": "vegetation",
+      "label": "green_planter_box_9",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 6
+      },
+      "category": "vegetation",
+      "label": "teal_planter_box_7",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 6
+      },
+      "category": "vegetation",
+      "label": "teal_planter_box_8",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 6
+      },
+      "category": "vegetation",
+      "label": "teal_planter_box_9",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "red_brick_facade_1",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "red_brick_facade_2",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "red_brick_facade_3",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "red_brick_facade_4",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "concrete_facade_1",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "concrete_facade_2",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "concrete_facade_3",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "concrete_facade_4",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "tan_facade_1",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "tan_facade_2",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "tan_facade_3",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "tan_facade_4",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_1",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_2",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_3",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_4",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "light_glass_facade_1",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "light_glass_facade_2",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "light_glass_facade_3",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 7
+      },
+      "category": "wall",
+      "label": "light_glass_facade_4",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 7
+      },
+      "category": "door",
+      "label": "stone_arch_entrance_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 7
+      },
+      "category": "door",
+      "label": "stone_arch_entrance_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 7
+      },
+      "category": "door",
+      "label": "wooden_archway_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 7
+      },
+      "category": "door",
+      "label": "wooden_archway_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 7
+      },
+      "category": "roof",
+      "label": "small_striped_awning_1",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 7
+      },
+      "category": "roof",
+      "label": "small_striped_awning_2",
+      "type": "roof"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 7
+      },
+      "category": "sign",
+      "label": "store_sign_1",
+      "type": "ui"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 7
+      },
+      "category": "sign",
+      "label": "store_sign_2",
+      "type": "ui"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 7
+      },
+      "category": "vendor",
+      "label": "vending_machine_1",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 7
+      },
+      "category": "item",
+      "label": "drink_can_1",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 7
+      },
+      "category": "item",
+      "label": "drink_can_2",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 7
+      },
+      "category": "vegetation",
+      "label": "brick_planter_1",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 7
+      },
+      "category": "vegetation",
+      "label": "brick_planter_2",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 7
+      },
+      "category": "vegetation",
+      "label": "brick_planter_3",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 7
+      },
+      "category": "sign",
+      "label": "neon_sign_1",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 7
+      },
+      "category": "sign",
+      "label": "neon_sign_2",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 7
+      },
+      "category": "sign",
+      "label": "neon_sign_3",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "red_brick_facade_5",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "red_brick_facade_6",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "red_brick_facade_7",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "red_brick_facade_8",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "concrete_facade_5",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "concrete_facade_6",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "concrete_facade_7",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "concrete_facade_8",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "tan_facade_5",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "tan_facade_6",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "tan_facade_7",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "tan_facade_8",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_5",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_6",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_7",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_8",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "light_glass_facade_5",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "light_glass_facade_6",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "light_glass_facade_7",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 8
+      },
+      "category": "wall",
+      "label": "light_glass_facade_8",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 8
+      },
+      "category": "door",
+      "label": "stone_arch_entrance_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 8
+      },
+      "category": "door",
+      "label": "stone_arch_entrance_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 8
+      },
+      "category": "door",
+      "label": "wooden_archway_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 8
+      },
+      "category": "door",
+      "label": "wooden_archway_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 8
+      },
+      "category": "roof",
+      "label": "green_store_awning_1",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_awning_row_8",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 8
+      },
+      "category": "roof",
+      "label": "green_store_awning_2",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_awning_row_8"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 8
+      },
+      "category": "roof",
+      "label": "green_store_awning_3",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_awning_row_8"
+      }
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 8
+      },
+      "category": "roof",
+      "label": "green_store_awning_4",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_awning_row_8",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 8
+      },
+      "category": "roof",
+      "label": "orange_store_awning_1",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_awning_row_8",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 8
+      },
+      "category": "roof",
+      "label": "orange_store_awning_2",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_awning_row_8"
+      }
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 8
+      },
+      "category": "roof",
+      "label": "orange_store_awning_3",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_awning_row_8",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 8
+      },
+      "category": "vegetation",
+      "label": "brick_planter_4",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 8
+      },
+      "category": "vegetation",
+      "label": "brick_planter_5",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 8
+      },
+      "category": "vegetation",
+      "label": "brick_planter_6",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 8
+      },
+      "category": "sign",
+      "label": "neon_sign_4",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 8
+      },
+      "category": "sign",
+      "label": "neon_sign_5",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 8
+      },
+      "category": "sign",
+      "label": "neon_sign_6",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "red_brick_facade_9",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "red_brick_facade_10",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "red_brick_facade_11",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "red_brick_facade_12",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "concrete_facade_9",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "concrete_facade_10",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "concrete_facade_11",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "concrete_facade_12",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "tan_facade_9",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "tan_facade_10",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "tan_facade_11",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "tan_facade_12",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_9",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_10",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_11",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_12",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "light_glass_facade_9",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "light_glass_facade_10",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "light_glass_facade_11",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 9
+      },
+      "category": "wall",
+      "label": "light_glass_facade_12",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 9
+      },
+      "category": "door",
+      "label": "stone_arch_entrance_5",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 9
+      },
+      "category": "door",
+      "label": "stone_arch_entrance_6",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 9
+      },
+      "category": "door",
+      "label": "wooden_archway_5",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 9
+      },
+      "category": "door",
+      "label": "wooden_archway_6",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 9
+      },
+      "category": "roof",
+      "label": "green_store_awning_5",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_awning_row_9",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 9
+      },
+      "category": "roof",
+      "label": "green_store_awning_6",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_awning_row_9"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 9
+      },
+      "category": "roof",
+      "label": "green_store_awning_7",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_awning_row_9"
+      }
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 9
+      },
+      "category": "roof",
+      "label": "green_store_awning_8",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_awning_row_9",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 9
+      },
+      "category": "roof",
+      "label": "orange_store_awning_4",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_awning_row_9",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 9
+      },
+      "category": "roof",
+      "label": "orange_store_awning_5",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_awning_row_9"
+      }
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 9
+      },
+      "category": "roof",
+      "label": "orange_store_awning_6",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_awning_row_9",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 9
+      },
+      "category": "vegetation",
+      "label": "brick_planter_7",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 9
+      },
+      "category": "vegetation",
+      "label": "brick_planter_8",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 9
+      },
+      "category": "vegetation",
+      "label": "brick_planter_9",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 9
+      },
+      "category": "storage",
+      "label": "trash_bag_1",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 9
+      },
+      "category": "storage",
+      "label": "trash_bag_2",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 9
+      },
+      "category": "storage",
+      "label": "trash_bag_3",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 10
+      },
+      "category": "wall",
+      "label": "red_brick_facade_13",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 10
+      },
+      "category": "wall",
+      "label": "red_brick_facade_14",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 10
+      },
+      "category": "wall",
+      "label": "red_brick_facade_15",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 10
+      },
+      "category": "wall",
+      "label": "red_brick_facade_16",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 10
+      },
+      "category": "wall",
+      "label": "concrete_facade_13",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 10
+      },
+      "category": "wall",
+      "label": "concrete_facade_14",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 10
+      },
+      "category": "wall",
+      "label": "concrete_facade_15",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 10
+      },
+      "category": "wall",
+      "label": "concrete_facade_16",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 10
+      },
+      "category": "wall",
+      "label": "tan_facade_13",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 10
+      },
+      "category": "wall",
+      "label": "tan_facade_14",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 10
+      },
+      "category": "wall",
+      "label": "tan_facade_15",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 10
+      },
+      "category": "wall",
+      "label": "tan_facade_16",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 10
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_13",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 10
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_14",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 10
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_15",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 10
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_16",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 10
+      },
+      "category": "wall",
+      "label": "light_glass_facade_13",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 10
+      },
+      "category": "wall",
+      "label": "light_glass_facade_14",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 10
+      },
+      "category": "wall",
+      "label": "light_glass_facade_15",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 10
+      },
+      "category": "wall",
+      "label": "light_glass_facade_16",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 10
+      },
+      "category": "door",
+      "label": "stone_arch_entrance_7",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 10
+      },
+      "category": "door",
+      "label": "stone_arch_entrance_8",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 10
+      },
+      "category": "door",
+      "label": "wooden_archway_7",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 10
+      },
+      "category": "door",
+      "label": "wooden_archway_8",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 10
+      },
+      "category": "roof",
+      "label": "green_store_awning_9",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_awning_row_10",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 10
+      },
+      "category": "roof",
+      "label": "green_store_awning_10",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_awning_row_10"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 10
+      },
+      "category": "roof",
+      "label": "green_store_awning_11",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_awning_row_10"
+      }
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 10
+      },
+      "category": "roof",
+      "label": "green_store_awning_12",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_awning_row_10",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 10
+      },
+      "category": "roof",
+      "label": "orange_store_awning_7",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_awning_row_10",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 10
+      },
+      "category": "roof",
+      "label": "orange_store_awning_8",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_awning_row_10"
+      }
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 10
+      },
+      "category": "roof",
+      "label": "orange_store_awning_9",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_awning_row_10",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 10
+      },
+      "category": "vegetation",
+      "label": "potted_city_tree_1",
+      "type": "tree"
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 10
+      },
+      "category": "vegetation",
+      "label": "potted_city_tree_2",
+      "type": "tree"
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 10
+      },
+      "category": "vegetation",
+      "label": "potted_city_tree_3",
+      "type": "tree"
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 10
+      },
+      "category": "vegetation",
+      "label": "potted_city_tree_4",
+      "type": "tree"
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 10
+      },
+      "category": "vegetation",
+      "label": "potted_city_tree_5",
+      "type": "tree"
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 10
+      },
+      "category": "vegetation",
+      "label": "potted_city_tree_6",
+      "type": "tree"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 11
+      },
+      "category": "wall",
+      "label": "red_brick_facade_17",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 11
+      },
+      "category": "wall",
+      "label": "red_brick_facade_18",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 11
+      },
+      "category": "wall",
+      "label": "red_brick_facade_19",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 11
+      },
+      "category": "wall",
+      "label": "red_brick_facade_20",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 11
+      },
+      "category": "wall",
+      "label": "concrete_facade_17",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 11
+      },
+      "category": "wall",
+      "label": "concrete_facade_18",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 11
+      },
+      "category": "wall",
+      "label": "concrete_facade_19",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 11
+      },
+      "category": "wall",
+      "label": "concrete_facade_20",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 11
+      },
+      "category": "wall",
+      "label": "tan_facade_17",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 11
+      },
+      "category": "wall",
+      "label": "tan_facade_18",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 11
+      },
+      "category": "wall",
+      "label": "tan_facade_19",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 11
+      },
+      "category": "wall",
+      "label": "tan_facade_20",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 11
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_17",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 11
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_18",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 11
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_19",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 11
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_20",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 11
+      },
+      "category": "wall",
+      "label": "light_glass_facade_17",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 11
+      },
+      "category": "wall",
+      "label": "light_glass_facade_18",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 11
+      },
+      "category": "wall",
+      "label": "light_glass_facade_19",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 11
+      },
+      "category": "wall",
+      "label": "light_glass_facade_20",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 11
+      },
+      "category": "door",
+      "label": "stone_arch_entrance_9",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 11
+      },
+      "category": "door",
+      "label": "stone_arch_entrance_10",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 11
+      },
+      "category": "door",
+      "label": "wooden_archway_9",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 11
+      },
+      "category": "door",
+      "label": "wooden_archway_10",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 11
+      },
+      "category": "roof",
+      "label": "green_store_awning_13",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_awning_row_11",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 11
+      },
+      "category": "roof",
+      "label": "green_store_awning_14",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_awning_row_11"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 11
+      },
+      "category": "roof",
+      "label": "green_store_awning_15",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_awning_row_11"
+      }
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 11
+      },
+      "category": "roof",
+      "label": "green_store_awning_16",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_awning_row_11",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 11
+      },
+      "category": "roof",
+      "label": "orange_store_awning_10",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_awning_row_11",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 11
+      },
+      "category": "roof",
+      "label": "orange_store_awning_11",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_awning_row_11"
+      }
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 11
+      },
+      "category": "roof",
+      "label": "orange_store_awning_12",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_awning_row_11",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 11
+      },
+      "category": "vegetation",
+      "label": "potted_city_tree_7",
+      "type": "tree"
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 11
+      },
+      "category": "vegetation",
+      "label": "potted_city_tree_8",
+      "type": "tree"
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 11
+      },
+      "category": "vegetation",
+      "label": "potted_city_tree_9",
+      "type": "tree"
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 11
+      },
+      "category": "vegetation",
+      "label": "potted_city_tree_10",
+      "type": "tree"
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 11
+      },
+      "category": "vegetation",
+      "label": "potted_city_tree_11",
+      "type": "tree"
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 11
+      },
+      "category": "vegetation",
+      "label": "potted_city_tree_12",
+      "type": "tree"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 12
+      },
+      "category": "wall",
+      "label": "red_brick_facade_21",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 12
+      },
+      "category": "wall",
+      "label": "red_brick_facade_22",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 12
+      },
+      "category": "wall",
+      "label": "red_brick_facade_23",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 12
+      },
+      "category": "wall",
+      "label": "red_brick_facade_24",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 12
+      },
+      "category": "wall",
+      "label": "concrete_facade_21",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 12
+      },
+      "category": "wall",
+      "label": "concrete_facade_22",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 12
+      },
+      "category": "wall",
+      "label": "concrete_facade_23",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 12
+      },
+      "category": "wall",
+      "label": "concrete_facade_24",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 12
+      },
+      "category": "wall",
+      "label": "tan_facade_21",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 12
+      },
+      "category": "wall",
+      "label": "tan_facade_22",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 12
+      },
+      "category": "wall",
+      "label": "tan_facade_23",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 12
+      },
+      "category": "wall",
+      "label": "tan_facade_24",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 12
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_21",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 12
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_22",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 12
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_23",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 12
+      },
+      "category": "wall",
+      "label": "blue_glass_facade_24",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 12
+      },
+      "category": "wall",
+      "label": "light_glass_facade_21",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 12
+      },
+      "category": "wall",
+      "label": "light_glass_facade_22",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 12
+      },
+      "category": "wall",
+      "label": "light_glass_facade_23",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 12
+      },
+      "category": "wall",
+      "label": "light_glass_facade_24",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 12
+      },
+      "category": "door",
+      "label": "stone_arch_entrance_11",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 12
+      },
+      "category": "door",
+      "label": "stone_arch_entrance_12",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 12
+      },
+      "category": "door",
+      "label": "wooden_archway_11",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 12
+      },
+      "category": "door",
+      "label": "wooden_archway_12",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 12
+      },
+      "category": "roof",
+      "label": "green_store_awning_17",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_awning_row_12",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 12
+      },
+      "category": "roof",
+      "label": "green_store_awning_18",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_awning_row_12"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 12
+      },
+      "category": "roof",
+      "label": "green_store_awning_19",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_awning_row_12"
+      }
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 12
+      },
+      "category": "roof",
+      "label": "green_store_awning_20",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_awning_row_12",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 12
+      },
+      "category": "roof",
+      "label": "orange_store_awning_13",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_awning_row_12",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 12
+      },
+      "category": "roof",
+      "label": "orange_store_awning_14",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_awning_row_12"
+      }
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 12
+      },
+      "category": "roof",
+      "label": "orange_store_awning_15",
+      "type": "roof",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_awning_row_12",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 12
+      },
+      "category": "vegetation",
+      "label": "potted_city_tree_13",
+      "type": "tree"
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 12
+      },
+      "category": "vegetation",
+      "label": "potted_city_tree_14",
+      "type": "tree"
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 12
+      },
+      "category": "vegetation",
+      "label": "potted_city_tree_15",
+      "type": "tree"
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 12
+      },
+      "category": "vegetation",
+      "label": "potted_city_tree_16",
+      "type": "tree"
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 12
+      },
+      "category": "vegetation",
+      "label": "potted_city_tree_17",
+      "type": "tree"
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 12
+      },
+      "category": "vegetation",
+      "label": "potted_city_tree_18",
+      "type": "tree"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 13
+      },
+      "category": "lighting",
+      "label": "wall_lantern_1",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 13
+      },
+      "category": "lighting",
+      "label": "wall_lantern_2",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 13
+      },
+      "category": "lighting",
+      "label": "wall_lantern_3",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 13
+      },
+      "category": "lighting",
+      "label": "wall_lantern_4",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 13
+      },
+      "category": "decoration",
+      "label": "clothesline_1",
+      "type": "decoration",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "clothesline_row13",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 13
+      },
+      "category": "decoration",
+      "label": "clothesline_2",
+      "type": "decoration",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "clothesline_row13"
+      }
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 13
+      },
+      "category": "decoration",
+      "label": "clothesline_3",
+      "type": "decoration",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "clothesline_row13"
+      }
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 13
+      },
+      "category": "decoration",
+      "label": "clothesline_4",
+      "type": "decoration",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "clothesline_row13",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 13
+      },
+      "category": "fence",
+      "label": "wooden_post_1",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 13
+      },
+      "category": "fence",
+      "label": "wooden_post_2",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "metal_trash_can_1",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "metal_trash_can_2",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "city_dumpster_1",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "city_dumpster_2",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "oil_drum_1",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "oil_drum_2",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 13
+      },
+      "category": "plumbing",
+      "label": "fire_hydrant_1",
+      "type": "plumbing"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 13
+      },
+      "category": "plumbing",
+      "label": "fire_hydrant_2",
+      "type": "plumbing"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "post_mailbox_1",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 13
+      },
+      "category": "storage",
+      "label": "post_mailbox_2",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 13
+      },
+      "category": "item",
+      "label": "street_tool_1",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 13
+      },
+      "category": "item",
+      "label": "street_tool_2",
+      "type": "item"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 13
+      },
+      "category": "sign",
+      "label": "street_sign_post_1",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 13
+      },
+      "category": "sign",
+      "label": "street_sign_post_2",
+      "type": "decoration"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 13
+      },
+      "category": "market",
+      "label": "green_store_counter_1",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 13
+      },
+      "category": "market",
+      "label": "green_store_counter_2",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 13
+      },
+      "category": "market",
+      "label": "green_store_counter_3",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 13
+      },
+      "category": "market",
+      "label": "green_store_counter_4",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 13
+      },
+      "category": "market",
+      "label": "orange_store_counter_1",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 13
+      },
+      "category": "market",
+      "label": "orange_store_counter_2",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 13
+      },
+      "category": "market",
+      "label": "orange_store_counter_3",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 13
+      },
+      "category": "vegetation",
+      "label": "potted_tree_pot_1",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 13
+      },
+      "category": "vegetation",
+      "label": "potted_tree_pot_2",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 13
+      },
+      "category": "vegetation",
+      "label": "potted_tree_pot_3",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 13
+      },
+      "category": "vegetation",
+      "label": "potted_tree_pot_4",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 13
+      },
+      "category": "vegetation",
+      "label": "potted_tree_pot_5",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 13
+      },
+      "category": "vegetation",
+      "label": "potted_tree_pot_6",
+      "type": "plant"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 14
+      },
+      "category": "lighting",
+      "label": "traffic_light_1",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 14
+      },
+      "category": "lighting",
+      "label": "traffic_light_2",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 14
+      },
+      "category": "lighting",
+      "label": "traffic_light_3",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 14
+      },
+      "category": "lighting",
+      "label": "traffic_light_4",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 14
+      },
+      "category": "utility",
+      "label": "utility_pole_1",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 14
+      },
+      "category": "utility",
+      "label": "utility_pole_2",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 14
+      },
+      "category": "utility",
+      "label": "utility_pole_3",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 14
+      },
+      "category": "utility",
+      "label": "utility_pole_4",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 14
+      },
+      "category": "lighting",
+      "label": "double_street_lamp_1",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 14
+      },
+      "category": "lighting",
+      "label": "double_street_lamp_2",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 14
+      },
+      "category": "lighting",
+      "label": "double_street_lamp_3",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 14
+      },
+      "category": "lighting",
+      "label": "double_street_lamp_4",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 14
+      },
+      "category": "storage",
+      "label": "cardboard_box_1",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 14
+      },
+      "category": "storage",
+      "label": "cardboard_box_2",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 14
+      },
+      "category": "barrier",
+      "label": "traffic_cone_1",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 14
+      },
+      "category": "barrier",
+      "label": "traffic_cone_2",
+      "type": "barrier"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 14
+      },
+      "category": "furniture",
+      "label": "park_bench_1",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 14
+      },
+      "category": "furniture",
+      "label": "park_bench_2",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 14
+      },
+      "category": "furniture",
+      "label": "park_bench_3",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 14
+      },
+      "category": "furniture",
+      "label": "park_bench_4",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 14
+      },
+      "category": "fence",
+      "label": "wooden_picket_fence_1",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 14
+      },
+      "category": "fence",
+      "label": "wooden_picket_fence_2",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 14
+      },
+      "category": "fence",
+      "label": "wooden_picket_fence_3",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 14
+      },
+      "category": "fence",
+      "label": "wooden_picket_fence_4",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 14
+      },
+      "category": "fence",
+      "label": "wooden_picket_fence_5",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 14
+      },
+      "category": "window",
+      "label": "framed_shop_window_1",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 14
+      },
+      "category": "window",
+      "label": "framed_shop_window_2",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 14
+      },
+      "category": "window",
+      "label": "framed_shop_window_3",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 14
+      },
+      "category": "door",
+      "label": "tall_glass_door_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 14
+      },
+      "category": "door",
+      "label": "tall_glass_door_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 14
+      },
+      "category": "door",
+      "label": "tall_glass_door_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 14
+      },
+      "category": "vendor",
+      "label": "food_cart_1",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 14
+      },
+      "category": "vendor",
+      "label": "food_cart_2",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 14
+      },
+      "category": "vendor",
+      "label": "food_cart_3",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 14
+      },
+      "category": "vendor",
+      "label": "umbrella_food_cart_1",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 14
+      },
+      "category": "vendor",
+      "label": "umbrella_food_cart_2",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 14
+      },
+      "category": "vendor",
+      "label": "umbrella_food_cart_3",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 15
+      },
+      "category": "lighting",
+      "label": "street_light_pole_1",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 15
+      },
+      "category": "lighting",
+      "label": "street_light_pole_2",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 15
+      },
+      "category": "lighting",
+      "label": "street_light_pole_3",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 15
+      },
+      "category": "lighting",
+      "label": "street_light_pole_4",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 15
+      },
+      "category": "utility",
+      "label": "utility_pole_5",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 15
+      },
+      "category": "utility",
+      "label": "utility_pole_6",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 15
+      },
+      "category": "utility",
+      "label": "utility_pole_7",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 15
+      },
+      "category": "utility",
+      "label": "utility_pole_8",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 15
+      },
+      "category": "lighting",
+      "label": "double_street_lamp_5",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 15
+      },
+      "category": "lighting",
+      "label": "double_street_lamp_6",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 15
+      },
+      "category": "lighting",
+      "label": "double_street_lamp_7",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 15
+      },
+      "category": "lighting",
+      "label": "double_street_lamp_8",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 15
+      },
+      "category": "storage",
+      "label": "wooden_crate_stack_1",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 15
+      },
+      "category": "storage",
+      "label": "wooden_crate_stack_2",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 15
+      },
+      "category": "storage",
+      "label": "wooden_crate_stack_3",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 15
+      },
+      "category": "storage",
+      "label": "wooden_crate_stack_4",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 15
+      },
+      "category": "furniture",
+      "label": "park_bench_5",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 15
+      },
+      "category": "furniture",
+      "label": "park_bench_6",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 15
+      },
+      "category": "furniture",
+      "label": "park_bench_7",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 15
+      },
+      "category": "furniture",
+      "label": "park_bench_8",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 15
+      },
+      "category": "fence",
+      "label": "wooden_picket_fence_6",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 15
+      },
+      "category": "fence",
+      "label": "wooden_picket_fence_7",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 15
+      },
+      "category": "fence",
+      "label": "wooden_picket_fence_8",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 15
+      },
+      "category": "fence",
+      "label": "wooden_picket_fence_9",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 15
+      },
+      "category": "fence",
+      "label": "wooden_picket_fence_10",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 15
+      },
+      "category": "window",
+      "label": "framed_shop_window_4",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 15
+      },
+      "category": "window",
+      "label": "framed_shop_window_5",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 15
+      },
+      "category": "window",
+      "label": "framed_shop_window_6",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 15
+      },
+      "category": "door",
+      "label": "tall_glass_door_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 15
+      },
+      "category": "door",
+      "label": "tall_glass_door_5",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 15
+      },
+      "category": "door",
+      "label": "tall_glass_door_6",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 15
+      },
+      "category": "vendor",
+      "label": "food_cart_4",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 15
+      },
+      "category": "vendor",
+      "label": "food_cart_5",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 15
+      },
+      "category": "vendor",
+      "label": "food_cart_6",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 15
+      },
+      "category": "vendor",
+      "label": "umbrella_food_cart_4",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 15
+      },
+      "category": "vendor",
+      "label": "umbrella_food_cart_5",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 15
+      },
+      "category": "vendor",
+      "label": "umbrella_food_cart_6",
+      "type": "table"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 16
+      },
+      "category": "lighting",
+      "label": "street_light_pole_5",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 16
+      },
+      "category": "lighting",
+      "label": "street_light_pole_6",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 16
+      },
+      "category": "lighting",
+      "label": "street_light_pole_7",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 16
+      },
+      "category": "lighting",
+      "label": "street_light_pole_8",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 16
+      },
+      "category": "utility",
+      "label": "utility_pole_9",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 16
+      },
+      "category": "utility",
+      "label": "utility_pole_10",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 16
+      },
+      "category": "utility",
+      "label": "utility_pole_11",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 16
+      },
+      "category": "utility",
+      "label": "utility_pole_12",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 16
+      },
+      "category": "lighting",
+      "label": "double_street_lamp_9",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 16
+      },
+      "category": "lighting",
+      "label": "double_street_lamp_10",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 16
+      },
+      "category": "lighting",
+      "label": "double_street_lamp_11",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 16
+      },
+      "category": "lighting",
+      "label": "double_street_lamp_12",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "wooden_crate_stack_5",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "wooden_crate_stack_6",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "wooden_crate_stack_7",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 16
+      },
+      "category": "storage",
+      "label": "wooden_crate_stack_8",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 16
+      },
+      "category": "furniture",
+      "label": "park_bench_9",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 16
+      },
+      "category": "furniture",
+      "label": "park_bench_10",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 16
+      },
+      "category": "furniture",
+      "label": "park_bench_11",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 16
+      },
+      "category": "furniture",
+      "label": "park_bench_12",
+      "type": "chair"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 16
+      },
+      "category": "fence",
+      "label": "wooden_picket_fence_11",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 16
+      },
+      "category": "fence",
+      "label": "wooden_picket_fence_12",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 16
+      },
+      "category": "fence",
+      "label": "wooden_picket_fence_13",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 16
+      },
+      "category": "fence",
+      "label": "wooden_picket_fence_14",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 16
+      },
+      "category": "fence",
+      "label": "wooden_picket_fence_15",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 16
+      },
+      "category": "window",
+      "label": "framed_shop_window_7",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 16
+      },
+      "category": "window",
+      "label": "framed_shop_window_8",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 16
+      },
+      "category": "window",
+      "label": "framed_shop_window_9",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 16
+      },
+      "category": "door",
+      "label": "tall_glass_door_7",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 16
+      },
+      "category": "door",
+      "label": "tall_glass_door_8",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 16
+      },
+      "category": "door",
+      "label": "tall_glass_door_9",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 16
+      },
+      "category": "vehicle",
+      "label": "green_car_1",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_car_a_row_16",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 16
+      },
+      "category": "vehicle",
+      "label": "green_car_2",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_car_a_row_16"
+      }
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 16
+      },
+      "category": "vehicle",
+      "label": "green_car_3",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_car_a_row_16",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 16
+      },
+      "category": "vehicle",
+      "label": "green_car_4",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_car_b_row_16",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 16
+      },
+      "category": "vehicle",
+      "label": "green_car_5",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_car_b_row_16"
+      }
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 16
+      },
+      "category": "vehicle",
+      "label": "green_car_6",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_car_b_row_16",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 17
+      },
+      "category": "lighting",
+      "label": "street_light_pole_9",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 17
+      },
+      "category": "lighting",
+      "label": "street_light_pole_10",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 17
+      },
+      "category": "lighting",
+      "label": "street_light_pole_11",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 17
+      },
+      "category": "lighting",
+      "label": "street_light_pole_12",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 17
+      },
+      "category": "utility",
+      "label": "utility_pole_13",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 17
+      },
+      "category": "utility",
+      "label": "utility_pole_14",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 17
+      },
+      "category": "utility",
+      "label": "utility_pole_15",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 17
+      },
+      "category": "utility",
+      "label": "utility_pole_16",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 17
+      },
+      "category": "lighting",
+      "label": "double_street_lamp_13",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 17
+      },
+      "category": "lighting",
+      "label": "double_street_lamp_14",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 17
+      },
+      "category": "lighting",
+      "label": "double_street_lamp_15",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 17
+      },
+      "category": "lighting",
+      "label": "double_street_lamp_16",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "wooden_crate_stack_9",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "wooden_crate_stack_10",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "wooden_crate_stack_11",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 17
+      },
+      "category": "storage",
+      "label": "wooden_crate_stack_12",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 17
+      },
+      "category": "fence",
+      "label": "chainlink_fence_1",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 17
+      },
+      "category": "fence",
+      "label": "chainlink_fence_2",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 17
+      },
+      "category": "fence",
+      "label": "chainlink_fence_3",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 17
+      },
+      "category": "fence",
+      "label": "metal_security_fence_1",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 17
+      },
+      "category": "fence",
+      "label": "metal_security_fence_2",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 17
+      },
+      "category": "fence",
+      "label": "metal_security_fence_3",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 17
+      },
+      "category": "fence",
+      "label": "metal_security_fence_4",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 17
+      },
+      "category": "fence",
+      "label": "metal_security_fence_5",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 17
+      },
+      "category": "fence",
+      "label": "metal_security_fence_6",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 17
+      },
+      "category": "window",
+      "label": "framed_shop_window_10",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 17
+      },
+      "category": "window",
+      "label": "framed_shop_window_11",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 17
+      },
+      "category": "window",
+      "label": "framed_shop_window_12",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 17
+      },
+      "category": "door",
+      "label": "tall_glass_door_10",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 17
+      },
+      "category": "door",
+      "label": "tall_glass_door_11",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 17
+      },
+      "category": "door",
+      "label": "tall_glass_door_12",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 17
+      },
+      "category": "vehicle",
+      "label": "green_car_7",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_car_a_row_17",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 17
+      },
+      "category": "vehicle",
+      "label": "green_car_8",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_car_a_row_17"
+      }
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 17
+      },
+      "category": "vehicle",
+      "label": "green_car_9",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_car_a_row_17",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 17
+      },
+      "category": "vehicle",
+      "label": "green_car_10",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_car_b_row_17",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 17
+      },
+      "category": "vehicle",
+      "label": "green_car_11",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_car_b_row_17"
+      }
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 17
+      },
+      "category": "vehicle",
+      "label": "green_car_12",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_car_b_row_17",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 18
+      },
+      "category": "lighting",
+      "label": "street_light_pole_13",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 18
+      },
+      "category": "lighting",
+      "label": "street_light_pole_14",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 18
+      },
+      "category": "lighting",
+      "label": "street_light_pole_15",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 18
+      },
+      "category": "lighting",
+      "label": "street_light_pole_16",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 18
+      },
+      "category": "utility",
+      "label": "utility_pole_17",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 18
+      },
+      "category": "utility",
+      "label": "utility_pole_18",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 18
+      },
+      "category": "utility",
+      "label": "utility_pole_19",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 18
+      },
+      "category": "utility",
+      "label": "utility_pole_20",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 18
+      },
+      "category": "lighting",
+      "label": "double_street_lamp_17",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 18
+      },
+      "category": "lighting",
+      "label": "double_street_lamp_18",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 18
+      },
+      "category": "lighting",
+      "label": "double_street_lamp_19",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 18
+      },
+      "category": "lighting",
+      "label": "double_street_lamp_20",
+      "type": "lighting"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 18
+      },
+      "category": "storage",
+      "label": "wooden_crate_stack_13",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 18
+      },
+      "category": "storage",
+      "label": "wooden_crate_stack_14",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 18
+      },
+      "category": "storage",
+      "label": "wooden_crate_stack_15",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 18
+      },
+      "category": "storage",
+      "label": "wooden_crate_stack_16",
+      "type": "storage"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 18
+      },
+      "category": "fence",
+      "label": "chainlink_fence_4",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 18
+      },
+      "category": "fence",
+      "label": "chainlink_fence_5",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 18
+      },
+      "category": "fence",
+      "label": "chainlink_fence_6",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 18
+      },
+      "category": "fence",
+      "label": "metal_security_fence_7",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 18
+      },
+      "category": "fence",
+      "label": "metal_security_fence_8",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 18
+      },
+      "category": "fence",
+      "label": "metal_security_fence_9",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 18
+      },
+      "category": "fence",
+      "label": "metal_security_fence_10",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 18
+      },
+      "category": "fence",
+      "label": "metal_security_fence_11",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 18
+      },
+      "category": "fence",
+      "label": "metal_security_fence_12",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 18
+      },
+      "category": "window",
+      "label": "framed_shop_window_13",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 18
+      },
+      "category": "window",
+      "label": "framed_shop_window_14",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 18
+      },
+      "category": "window",
+      "label": "framed_shop_window_15",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 18
+      },
+      "category": "door",
+      "label": "tall_glass_door_13",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 18
+      },
+      "category": "door",
+      "label": "tall_glass_door_14",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 18
+      },
+      "category": "door",
+      "label": "tall_glass_door_15",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 18
+      },
+      "category": "vehicle",
+      "label": "green_car_13",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_car_a_row_18",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 18
+      },
+      "category": "vehicle",
+      "label": "green_car_14",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_car_a_row_18"
+      }
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 18
+      },
+      "category": "vehicle",
+      "label": "green_car_15",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_car_a_row_18",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 18
+      },
+      "category": "vehicle",
+      "label": "green_car_16",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_car_b_row_18",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 18
+      },
+      "category": "vehicle",
+      "label": "green_car_17",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_car_b_row_18"
+      }
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 18
+      },
+      "category": "vehicle",
+      "label": "green_car_18",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "green_car_b_row_18",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 19
+      },
+      "category": "ground",
+      "label": "grey_sidewalk_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 19
+      },
+      "category": "ground",
+      "label": "grey_sidewalk_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 19
+      },
+      "category": "ground",
+      "label": "grey_sidewalk_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 19
+      },
+      "category": "ground",
+      "label": "beige_sidewalk_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 19
+      },
+      "category": "ground",
+      "label": "beige_sidewalk_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 19
+      },
+      "category": "ground",
+      "label": "beige_sidewalk_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 19
+      },
+      "category": "ground",
+      "label": "stone_paver_sidewalk_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 19
+      },
+      "category": "ground",
+      "label": "stone_paver_sidewalk_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 19
+      },
+      "category": "ground",
+      "label": "stone_paver_sidewalk_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 19
+      },
+      "category": "road",
+      "label": "road_line_marking_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 19
+      },
+      "category": "road",
+      "label": "road_line_marking_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 19
+      },
+      "category": "road",
+      "label": "road_line_marking_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 19
+      },
+      "category": "road",
+      "label": "road_line_marking_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 19
+      },
+      "category": "road",
+      "label": "road_line_marking_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 19
+      },
+      "category": "road",
+      "label": "road_line_marking_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 19
+      },
+      "category": "road",
+      "label": "road_line_marking_7",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 19
+      },
+      "category": "fence",
+      "label": "chainlink_fence_base_1",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 19
+      },
+      "category": "fence",
+      "label": "chainlink_fence_base_2",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 19
+      },
+      "category": "fence",
+      "label": "chainlink_fence_base_3",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 19
+      },
+      "category": "fence",
+      "label": "chainlink_fence_base_4",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 19
+      },
+      "category": "fence",
+      "label": "metal_fence_base_1",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 19
+      },
+      "category": "fence",
+      "label": "metal_fence_base_2",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 19
+      },
+      "category": "fence",
+      "label": "metal_fence_base_3",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 19
+      },
+      "category": "fence",
+      "label": "metal_fence_base_4",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 19
+      },
+      "category": "fence",
+      "label": "metal_fence_base_5",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 19
+      },
+      "category": "window",
+      "label": "shop_window_base_1",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 19
+      },
+      "category": "window",
+      "label": "shop_window_base_2",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 19
+      },
+      "category": "window",
+      "label": "shop_window_base_3",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 19
+      },
+      "category": "door",
+      "label": "glass_door_base_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 19
+      },
+      "category": "door",
+      "label": "glass_door_base_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 19
+      },
+      "category": "door",
+      "label": "glass_door_base_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 19
+      },
+      "category": "vehicle",
+      "label": "green_car_chassis_1",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 19
+      },
+      "category": "vehicle",
+      "label": "green_car_chassis_2",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 19
+      },
+      "category": "vehicle",
+      "label": "green_car_chassis_3",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 19
+      },
+      "category": "vehicle",
+      "label": "green_car_chassis_4",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 19
+      },
+      "category": "vehicle",
+      "label": "green_car_chassis_5",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 19
+      },
+      "category": "vehicle",
+      "label": "green_car_chassis_6",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 20
+      },
+      "category": "ground",
+      "label": "grey_sidewalk_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 20
+      },
+      "category": "ground",
+      "label": "grey_sidewalk_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 20
+      },
+      "category": "ground",
+      "label": "grey_sidewalk_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 20
+      },
+      "category": "ground",
+      "label": "beige_sidewalk_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 20
+      },
+      "category": "ground",
+      "label": "beige_sidewalk_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 20
+      },
+      "category": "ground",
+      "label": "beige_sidewalk_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 20
+      },
+      "category": "ground",
+      "label": "stone_paver_sidewalk_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 20
+      },
+      "category": "ground",
+      "label": "stone_paver_sidewalk_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 20
+      },
+      "category": "ground",
+      "label": "stone_paver_sidewalk_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 20
+      },
+      "category": "road",
+      "label": "road_line_marking_8",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 20
+      },
+      "category": "road",
+      "label": "road_line_marking_9",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 20
+      },
+      "category": "road",
+      "label": "road_line_marking_10",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 20
+      },
+      "category": "road",
+      "label": "road_line_marking_11",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 20
+      },
+      "category": "road",
+      "label": "road_line_marking_12",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 20
+      },
+      "category": "road",
+      "label": "road_line_marking_13",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 20
+      },
+      "category": "road",
+      "label": "road_line_marking_14",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 20
+      },
+      "category": "fence",
+      "label": "chainlink_fence_base_5",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 20
+      },
+      "category": "fence",
+      "label": "chainlink_fence_base_6",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 20
+      },
+      "category": "fence",
+      "label": "chainlink_fence_base_7",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 20
+      },
+      "category": "fence",
+      "label": "chainlink_fence_base_8",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 20
+      },
+      "category": "fence",
+      "label": "metal_fence_base_6",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 20
+      },
+      "category": "fence",
+      "label": "metal_fence_base_7",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 20
+      },
+      "category": "fence",
+      "label": "metal_fence_base_8",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 20
+      },
+      "category": "fence",
+      "label": "metal_fence_base_9",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 20
+      },
+      "category": "fence",
+      "label": "metal_fence_base_10",
+      "type": "fence"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 20
+      },
+      "category": "window",
+      "label": "shop_window_base_4",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 20
+      },
+      "category": "window",
+      "label": "shop_window_base_5",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 20
+      },
+      "category": "window",
+      "label": "shop_window_base_6",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 20
+      },
+      "category": "door",
+      "label": "glass_door_base_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 20
+      },
+      "category": "door",
+      "label": "glass_door_base_5",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 20
+      },
+      "category": "door",
+      "label": "glass_door_base_6",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 20
+      },
+      "category": "vehicle",
+      "label": "green_car_chassis_7",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 20
+      },
+      "category": "vehicle",
+      "label": "green_car_chassis_8",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 20
+      },
+      "category": "vehicle",
+      "label": "green_car_chassis_9",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 20
+      },
+      "category": "vehicle",
+      "label": "green_car_chassis_10",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 20
+      },
+      "category": "vehicle",
+      "label": "green_car_chassis_11",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 20
+      },
+      "category": "vehicle",
+      "label": "green_car_chassis_12",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 21
+      },
+      "category": "ground",
+      "label": "grey_curb_drain_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 21
+      },
+      "category": "ground",
+      "label": "grey_curb_drain_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 21
+      },
+      "category": "ground",
+      "label": "grey_curb_drain_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 21
+      },
+      "category": "ground",
+      "label": "tan_curb_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 21
+      },
+      "category": "ground",
+      "label": "tan_curb_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 21
+      },
+      "category": "ground",
+      "label": "tan_curb_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 21
+      },
+      "category": "ground",
+      "label": "light_curb_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 21
+      },
+      "category": "ground",
+      "label": "light_curb_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 21
+      },
+      "category": "ground",
+      "label": "light_curb_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 21
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 21
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 21
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 21
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 21
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 21
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 21
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_7",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 21
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_8",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 21
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_9",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 21
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_10",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 21
+      },
+      "category": "road",
+      "label": "road_arrow_marking_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 21
+      },
+      "category": "ground",
+      "label": "cracked_pavement_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 21
+      },
+      "category": "ground",
+      "label": "cracked_pavement_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 21
+      },
+      "category": "window",
+      "label": "damaged_glass_window_1",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 21
+      },
+      "category": "window",
+      "label": "damaged_glass_window_2",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 21
+      },
+      "category": "door",
+      "label": "office_double_glass_door_1",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "office_double_door_left_row_21",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 21
+      },
+      "category": "door",
+      "label": "office_double_glass_door_2",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "office_double_door_left_row_21",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 21
+      },
+      "category": "door",
+      "label": "office_double_glass_door_3",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "office_double_door_right_row_21",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 21
+      },
+      "category": "door",
+      "label": "office_double_glass_door_4",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "office_double_door_right_row_21",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 21
+      },
+      "category": "door",
+      "label": "security_dark_door_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 21
+      },
+      "category": "door",
+      "label": "security_dark_door_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 21
+      },
+      "category": "door",
+      "label": "security_dark_door_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 21
+      },
+      "category": "vehicle",
+      "label": "grey_car_1",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "grey_car_a_row_21",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 21
+      },
+      "category": "vehicle",
+      "label": "grey_car_2",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "grey_car_a_row_21"
+      }
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 21
+      },
+      "category": "vehicle",
+      "label": "grey_car_3",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "grey_car_a_row_21",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 21
+      },
+      "category": "vehicle",
+      "label": "grey_car_4",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "grey_car_b_row_21",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 21
+      },
+      "category": "vehicle",
+      "label": "grey_car_5",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "grey_car_b_row_21"
+      }
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 21
+      },
+      "category": "vehicle",
+      "label": "grey_car_6",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "grey_car_b_row_21",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 22
+      },
+      "category": "ground",
+      "label": "grey_curb_drain_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 22
+      },
+      "category": "ground",
+      "label": "grey_curb_drain_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 22
+      },
+      "category": "ground",
+      "label": "grey_curb_drain_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 22
+      },
+      "category": "ground",
+      "label": "tan_curb_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 22
+      },
+      "category": "ground",
+      "label": "tan_curb_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 22
+      },
+      "category": "ground",
+      "label": "tan_curb_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 22
+      },
+      "category": "ground",
+      "label": "light_curb_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 22
+      },
+      "category": "ground",
+      "label": "light_curb_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 22
+      },
+      "category": "ground",
+      "label": "light_curb_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 22
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_11",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 22
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_12",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 22
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_13",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 22
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_14",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 22
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_15",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 22
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_16",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 22
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_17",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 22
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_18",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 22
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_19",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 22
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_20",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 22
+      },
+      "category": "road",
+      "label": "road_arrow_marking_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 22
+      },
+      "category": "ground",
+      "label": "cracked_pavement_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 22
+      },
+      "category": "ground",
+      "label": "cracked_pavement_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 22
+      },
+      "category": "window",
+      "label": "damaged_glass_window_3",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 22
+      },
+      "category": "window",
+      "label": "damaged_glass_window_4",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 22
+      },
+      "category": "door",
+      "label": "office_double_glass_door_5",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "office_double_door_left_row_22",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 22
+      },
+      "category": "door",
+      "label": "office_double_glass_door_6",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "office_double_door_left_row_22",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 22
+      },
+      "category": "door",
+      "label": "office_double_glass_door_7",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "office_double_door_right_row_22",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 22
+      },
+      "category": "door",
+      "label": "office_double_glass_door_8",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "office_double_door_right_row_22",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 22
+      },
+      "category": "door",
+      "label": "security_dark_door_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 22
+      },
+      "category": "door",
+      "label": "security_dark_door_5",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 22
+      },
+      "category": "door",
+      "label": "security_dark_door_6",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 22
+      },
+      "category": "vehicle",
+      "label": "grey_car_7",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "grey_car_a_row_22",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 22
+      },
+      "category": "vehicle",
+      "label": "grey_car_8",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "grey_car_a_row_22"
+      }
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 22
+      },
+      "category": "vehicle",
+      "label": "grey_car_9",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "grey_car_a_row_22",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 22
+      },
+      "category": "vehicle",
+      "label": "grey_car_10",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "grey_car_b_row_22",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 22
+      },
+      "category": "vehicle",
+      "label": "grey_car_11",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "grey_car_b_row_22"
+      }
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 22
+      },
+      "category": "vehicle",
+      "label": "grey_car_12",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "grey_car_b_row_22",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 23
+      },
+      "category": "ground",
+      "label": "grey_curb_drain_7",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 23
+      },
+      "category": "ground",
+      "label": "grey_curb_drain_8",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 23
+      },
+      "category": "ground",
+      "label": "grey_curb_drain_9",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 23
+      },
+      "category": "ground",
+      "label": "tan_curb_7",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 23
+      },
+      "category": "ground",
+      "label": "tan_curb_8",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 23
+      },
+      "category": "ground",
+      "label": "tan_curb_9",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 23
+      },
+      "category": "ground",
+      "label": "light_curb_7",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 23
+      },
+      "category": "ground",
+      "label": "light_curb_8",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 23
+      },
+      "category": "ground",
+      "label": "light_curb_9",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 23
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_21",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 23
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_22",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 23
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_23",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 23
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_24",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 23
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_25",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 23
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_26",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 23
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_27",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 23
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_28",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 23
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_29",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 23
+      },
+      "category": "road",
+      "label": "asphalt_crosswalk_30",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 23
+      },
+      "category": "road",
+      "label": "road_arrow_marking_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 23
+      },
+      "category": "ground",
+      "label": "cracked_pavement_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 23
+      },
+      "category": "ground",
+      "label": "cracked_pavement_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 23
+      },
+      "category": "window",
+      "label": "damaged_glass_window_5",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 23
+      },
+      "category": "window",
+      "label": "damaged_glass_window_6",
+      "type": "window"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 23
+      },
+      "category": "door",
+      "label": "office_double_glass_door_9",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "office_double_door_left_row_23",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 23
+      },
+      "category": "door",
+      "label": "office_double_glass_door_10",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "office_double_door_left_row_23",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 23
+      },
+      "category": "door",
+      "label": "office_double_glass_door_11",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "office_double_door_right_row_23",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 23
+      },
+      "category": "door",
+      "label": "office_double_glass_door_12",
+      "type": "door",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "office_double_door_right_row_23",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 23
+      },
+      "category": "door",
+      "label": "security_dark_door_7",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 23
+      },
+      "category": "door",
+      "label": "security_dark_door_8",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 23
+      },
+      "category": "door",
+      "label": "security_dark_door_9",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 23
+      },
+      "category": "vehicle",
+      "label": "grey_car_13",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "grey_car_a_row_23",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 23
+      },
+      "category": "vehicle",
+      "label": "grey_car_14",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "grey_car_a_row_23"
+      }
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 23
+      },
+      "category": "vehicle",
+      "label": "grey_car_15",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "grey_car_a_row_23",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 23
+      },
+      "category": "vehicle",
+      "label": "grey_car_16",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "grey_car_b_row_23",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 23
+      },
+      "category": "vehicle",
+      "label": "grey_car_17",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "grey_car_b_row_23"
+      }
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 23
+      },
+      "category": "vehicle",
+      "label": "grey_car_18",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "grey_car_b_row_23",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 24
+      },
+      "category": "ground",
+      "label": "city_terrain_transition_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 24
+      },
+      "category": "ground",
+      "label": "city_terrain_transition_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 24
+      },
+      "category": "ground",
+      "label": "city_terrain_transition_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 24
+      },
+      "category": "ground",
+      "label": "city_terrain_transition_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 24
+      },
+      "category": "ground",
+      "label": "city_terrain_transition_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 24
+      },
+      "category": "ground",
+      "label": "city_terrain_transition_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 24
+      },
+      "category": "ground",
+      "label": "city_terrain_transition_7",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 24
+      },
+      "category": "ground",
+      "label": "city_terrain_transition_8",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 24
+      },
+      "category": "ground",
+      "label": "city_terrain_transition_9",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 24
+      },
+      "category": "road",
+      "label": "road_symbol_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 24
+      },
+      "category": "road",
+      "label": "road_symbol_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 24
+      },
+      "category": "road",
+      "label": "road_symbol_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 24
+      },
+      "category": "road",
+      "label": "road_symbol_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 24
+      },
+      "category": "road",
+      "label": "road_symbol_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 24
+      },
+      "category": "road",
+      "label": "road_symbol_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 24
+      },
+      "category": "road",
+      "label": "road_symbol_7",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 24
+      },
+      "category": "road",
+      "label": "asphalt_road_tile_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 24
+      },
+      "category": "road",
+      "label": "asphalt_road_tile_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 24
+      },
+      "category": "road",
+      "label": "asphalt_road_tile_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 24
+      },
+      "category": "road",
+      "label": "road_arrow_marking_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 24
+      },
+      "category": "wall",
+      "label": "tiled_storefront_base_1",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 24
+      },
+      "category": "wall",
+      "label": "tiled_storefront_base_2",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 24
+      },
+      "category": "wall",
+      "label": "tiled_storefront_base_3",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 24
+      },
+      "category": "wall",
+      "label": "tiled_storefront_base_4",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 24
+      },
+      "category": "door",
+      "label": "glass_door_bottom_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 24
+      },
+      "category": "door",
+      "label": "glass_door_bottom_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 24
+      },
+      "category": "door",
+      "label": "glass_door_bottom_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 24
+      },
+      "category": "door",
+      "label": "glass_door_bottom_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 24
+      },
+      "category": "door",
+      "label": "dark_door_bottom_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 24
+      },
+      "category": "door",
+      "label": "dark_door_bottom_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 24
+      },
+      "category": "door",
+      "label": "dark_door_bottom_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 24
+      },
+      "category": "vehicle",
+      "label": "orange_car_1",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 24
+      },
+      "category": "vehicle",
+      "label": "orange_car_2",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 24
+      },
+      "category": "vehicle",
+      "label": "orange_car_3",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 24
+      },
+      "category": "vehicle",
+      "label": "orange_car_4",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 24
+      },
+      "category": "vehicle",
+      "label": "orange_car_5",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 24
+      },
+      "category": "vehicle",
+      "label": "orange_car_6",
+      "type": "mechanism"
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 25
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 25
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 25
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 25
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 25
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 25
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 25
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_7",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 25
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_8",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 25
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_9",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 25
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_1",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 25
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_2",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 25
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_3",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 25
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_4",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 25
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_5",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 25
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_6",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 25
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_7",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 25
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_8",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 25
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_9",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 25
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_10",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 25
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_11",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 25
+      },
+      "category": "wall",
+      "label": "storefront_base_tile_1",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 25
+      },
+      "category": "wall",
+      "label": "storefront_base_tile_2",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 25
+      },
+      "category": "wall",
+      "label": "storefront_base_tile_3",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 25
+      },
+      "category": "wall",
+      "label": "storefront_base_tile_4",
+      "type": "wall"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 25
+      },
+      "category": "door",
+      "label": "office_door_threshold_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 25
+      },
+      "category": "door",
+      "label": "office_door_threshold_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 25
+      },
+      "category": "door",
+      "label": "office_door_threshold_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 25
+      },
+      "category": "door",
+      "label": "office_door_threshold_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 25
+      },
+      "category": "door",
+      "label": "dark_door_threshold_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 25
+      },
+      "category": "door",
+      "label": "dark_door_threshold_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 25
+      },
+      "category": "door",
+      "label": "dark_door_threshold_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 25
+      },
+      "category": "vehicle",
+      "label": "orange_car_7",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_car_a_row_25",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 25
+      },
+      "category": "vehicle",
+      "label": "orange_car_8",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_car_a_row_25"
+      }
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 25
+      },
+      "category": "vehicle",
+      "label": "orange_car_9",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_car_a_row_25",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 25
+      },
+      "category": "vehicle",
+      "label": "orange_car_10",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_car_b_row_25",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 25
+      },
+      "category": "vehicle",
+      "label": "orange_car_11",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_car_b_row_25"
+      }
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 25
+      },
+      "category": "vehicle",
+      "label": "orange_car_12",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_car_b_row_25",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 26
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_10",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 26
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_11",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 26
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_12",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 26
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_13",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 26
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_14",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 26
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_15",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 26
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_16",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 26
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_17",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 26
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_18",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 26
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_12",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 26
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_13",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 26
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_14",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 26
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_15",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 26
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_16",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 26
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_17",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 26
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_18",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 26
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_19",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 26
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_20",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 26
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_21",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 26
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_22",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 26
+      },
+      "category": "door",
+      "label": "wooden_city_door_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 26
+      },
+      "category": "door",
+      "label": "wooden_city_door_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 26
+      },
+      "category": "door",
+      "label": "green_metal_door_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 26
+      },
+      "category": "door",
+      "label": "green_metal_door_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 26
+      },
+      "category": "door",
+      "label": "orange_metal_door_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 26
+      },
+      "category": "door",
+      "label": "orange_metal_door_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 26
+      },
+      "category": "door",
+      "label": "grey_metal_door_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 26
+      },
+      "category": "door",
+      "label": "grey_metal_door_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 26
+      },
+      "category": "door",
+      "label": "security_shutter_1",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 26
+      },
+      "category": "door",
+      "label": "security_shutter_2",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 26
+      },
+      "category": "door",
+      "label": "security_shutter_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 26
+      },
+      "category": "vehicle",
+      "label": "orange_car_13",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_car_a_row_26",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 26
+      },
+      "category": "vehicle",
+      "label": "orange_car_14",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_car_a_row_26"
+      }
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 26
+      },
+      "category": "vehicle",
+      "label": "orange_car_15",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_car_a_row_26",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 26
+      },
+      "category": "vehicle",
+      "label": "orange_car_16",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_car_b_row_26",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 26
+      },
+      "category": "vehicle",
+      "label": "orange_car_17",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_car_b_row_26"
+      }
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 26
+      },
+      "category": "vehicle",
+      "label": "orange_car_18",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_car_b_row_26",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 0,
+        "y": 27
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_19",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 1,
+        "y": 27
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_20",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 2,
+        "y": 27
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_21",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 3,
+        "y": 27
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_22",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 4,
+        "y": 27
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_23",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 5,
+        "y": 27
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_24",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 6,
+        "y": 27
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_25",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 7,
+        "y": 27
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_26",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 8,
+        "y": 27
+      },
+      "category": "ground",
+      "label": "city_lawn_grass_27",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 9,
+        "y": 27
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_23",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 10,
+        "y": 27
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_24",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 11,
+        "y": 27
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_25",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 12,
+        "y": 27
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_26",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 13,
+        "y": 27
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_27",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 14,
+        "y": 27
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_28",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 15,
+        "y": 27
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_29",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 27
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_30",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 17,
+        "y": 27
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_31",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 18,
+        "y": 27
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_32",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 19,
+        "y": 27
+      },
+      "category": "ground",
+      "label": "city_garden_dirt_33",
+      "type": "ground"
+    },
+    {
+      "position": {
+        "x": 20,
+        "y": 27
+      },
+      "category": "door",
+      "label": "wooden_city_door_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 21,
+        "y": 27
+      },
+      "category": "door",
+      "label": "wooden_city_door_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 22,
+        "y": 27
+      },
+      "category": "door",
+      "label": "green_metal_door_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 23,
+        "y": 27
+      },
+      "category": "door",
+      "label": "green_metal_door_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 24,
+        "y": 27
+      },
+      "category": "door",
+      "label": "orange_metal_door_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 25,
+        "y": 27
+      },
+      "category": "door",
+      "label": "orange_metal_door_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 26,
+        "y": 27
+      },
+      "category": "door",
+      "label": "grey_metal_door_3",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 27,
+        "y": 27
+      },
+      "category": "door",
+      "label": "grey_metal_door_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 28,
+        "y": 27
+      },
+      "category": "door",
+      "label": "security_shutter_4",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 29,
+        "y": 27
+      },
+      "category": "door",
+      "label": "security_shutter_5",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 30,
+        "y": 27
+      },
+      "category": "door",
+      "label": "security_shutter_6",
+      "type": "door"
+    },
+    {
+      "position": {
+        "x": 31,
+        "y": 27
+      },
+      "category": "vehicle",
+      "label": "orange_car_19",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_car_a_row_27",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 32,
+        "y": 27
+      },
+      "category": "vehicle",
+      "label": "orange_car_20",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_car_a_row_27"
+      }
+    },
+    {
+      "position": {
+        "x": 33,
+        "y": 27
+      },
+      "category": "vehicle",
+      "label": "orange_car_21",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_car_a_row_27",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    },
+    {
+      "position": {
+        "x": 34,
+        "y": 27
+      },
+      "category": "vehicle",
+      "label": "orange_car_22",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_car_b_row_27",
+        "orientation": "horizontal",
+        "end": "left"
+      }
+    },
+    {
+      "position": {
+        "x": 35,
+        "y": 27
+      },
+      "category": "vehicle",
+      "label": "orange_car_23",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_car_b_row_27"
+      }
+    },
+    {
+      "position": {
+        "x": 36,
+        "y": 27
+      },
+      "category": "vehicle",
+      "label": "orange_car_24",
+      "type": "mechanism",
+      "multipart": {
+        "type": "linear-end",
+        "multipartName": "orange_car_b_row_27",
+        "orientation": "horizontal",
+        "end": "right"
+      }
+    }
+  ]
+}

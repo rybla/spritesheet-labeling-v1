@@ -1,0 +1,13 @@
+{
+  "name": "spritesheet-labeling-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.12.0",
+      "onFail": "download"
+    }
+  }
+}
